@@ -1,0 +1,1040 @@
+{
+ "titel": "Heizungs-Matrix für das Ein- und Zweifamilienhaus",
+ "haustypen": [
+  {
+   "name": "Passivhaus",
+   "klasse": "A++",
+   "hwb": "≤ 10",
+   "fussnote": "1",
+   "zusatz": "zertifiziert oder gleichwertig, mit Lüftungsanlage mit Wärmerückgewinnung",
+   "tooltip": "Extrem gut gedämmte Gebäude, die kaum noch Heizwärme brauchen. Meist mit Dreifachverglasung, luftdichter Hülle und kontrollierter Wohnraumlüftung."
+  },
+  {
+   "name": "Passivhaus-Niveau / KfW-Effizienzhaus 40",
+   "klasse": "A+",
+   "hwb": "≤ 15",
+   "fussnote": "1",
+   "zusatz": "sehr effizienter Neubau oder Sanierung auf Spitzenniveau",
+   "tooltip": "Neubauten oder Komplettsanierungen, die als KfW-Effizienzhaus 40 gefördert wurden oder Passivhaus-Standard erreichen."
+  },
+  {
+   "name": "KfW-Effizienzhaus 55 / sehr guter Neubau",
+   "klasse": "A",
+   "hwb": "≤ 25",
+   "fussnote": "1",
+   "zusatz": "Neubau mit deutlich besserer Dämmung als gesetzlich gefordert",
+   "tooltip": "Typisch für geförderte Neubauten der letzten Jahre oder für umfassende Sanierungen auf Effizienzhaus-Niveau."
+  },
+  {
+   "name": "Neubau ab ca. 2009",
+   "klasse": "B",
+   "hwb": "≤ 50",
+   "fussnote": "",
+   "zusatz": "gebaut nach EnEV 2009, EnEV 2014/2016, GEG oder GModG",
+   "tooltip": "Gebäude, die die gesetzlichen Anforderungen der letzten 15 Jahre erfüllen, aber nicht darüber hinausgehen."
+  },
+  {
+   "name": "Baujahr ca. 1995–2008 oder gut saniert",
+   "klasse": "C",
+   "hwb": "≤ 100",
+   "fussnote": "",
+   "zusatz": "nach Wärmeschutzverordnung 1995 bzw. EnEV 2002/2007, oder älterer Bau mit gedämmtem Dach, gedämmter Fassade und neuen Fenstern",
+   "tooltip": "Solide gedämmte Häuser. Ältere Gebäude fallen hierher, wenn die wichtigsten Teile der Gebäudehülle bereits modernisiert sind."
+  },
+  {
+   "name": "Altbau vor ca. 1995, un- oder teilsaniert",
+   "klasse": "D",
+   "hwb": "> 100",
+   "fussnote": "",
+   "zusatz": "z. B. nur neue Fenster oder nur Dach gedämmt",
+   "hinweis": "Tipp: Bei einem un- oder teilsanierten Haus lohnt es sich, zuerst die Gebäudehülle zu verbessern und dann die Heizung zu tauschen. Die neue Heizung kann dann kleiner ausfallen und arbeitet effizienter; oft kommt dann auch eine Wärmepumpe in Frage. Der <a href=\"https://energiewende-oberland.de/hp20787/Sanierungs-Checks.htm\">Sanierungs-Check der Energiewende Oberland</a> zeigt, welche Maßnahmen sich für Ihr Haus lohnen.",
+   "tooltip": "Der Großteil der Bestandsgebäude. Bei Häusern vor 1977 ohne Sanierung liegt der Bedarf oft bei 150 bis 250 kWh/(m²·a). Hier lohnt es sich meist, vor oder zusammen mit dem Heizungstausch über Dämmmaßnahmen nachzudenken."
+  }
+ ],
+ "zusatzspalten": [
+  {
+   "name": "Solarthermie",
+   "gruppe": "warmwasser"
+  },
+  {
+   "name": "Wärmepumpe + Photovoltaik",
+   "gruppe": "warmwasser"
+  },
+  {
+   "name": "Verknüpfung von Wärme- und Stromerzeugung über Smart Grid Ready",
+   "gruppe": "strom"
+  }
+ ],
+ "gruppen": {
+  "haustypen": {
+   "titel": "Wie gut ist das Haus gedämmt?",
+   "erklaerung": "Gemeint ist der Heizwärmebedarf, also die Wärme, die Ihr Haus pro Quadratmeter und Jahr allein für die Raumheizung braucht. Er hängt von Dämmung, Fenstern und Bauweise ab, nicht von der Heizung. Ihr genauer Wert steht in einem Bedarfsausweis (Angabe „Nutzenergie“ oder „Heizwärmebedarf“). Die Effizienzklasse (A+ bis H) in Ihrem Energieausweis ist etwas anderes, denn sie berücksichtigt auch die Heizung und das Warmwasser. Wenn Sie keinen Wert haben, orientieren Sie sich am Baujahr und daran, was bereits saniert wurde."
+  },
+  "warmwasser": {
+   "titel": "Warmwasserbereitung empfohlen mit …",
+   "erklaerung": "Die Kombination mit einer Komfortlüftungsanlage und mit Sonnenenergie (für die Warmwasserbereitung, Heizungsunterstützung oder Stromerzeugung) wird für jedes Heizsystem empfohlen. Die individuelle Technologie-Entscheidung (Solarthermie oder Photovoltaik) muss im Einzelfall geprüft werden.",
+   "links": [
+    {
+     "text": "So funktioniert Solarthermie",
+     "url": "https://energiewende-oberland.de/hp16154/Solarthermie.htm"
+    },
+    {
+     "text": "Mehr zur Photovoltaik",
+     "url": "https://energiewende-oberland.de/hp17684/Photovoltaik.htm"
+    }
+   ]
+  },
+  "strom": {
+   "titel": "Wind- und Sonnenenergie",
+   "erklaerung": "Wärmepumpen und Kombigeräte lassen sich zusammen mit Strom- oder Wärmespeichern so steuern, dass sie selbst erzeugten Solarstrom oder erneuerbaren Strom aus dem Netz optimal nutzen, also vor allem dann laufen, wenn viel Wind- und Sonnenstrom vorhanden ist. Wer die Wärmepumpe beim Netzbetreiber als steuerbare Verbrauchseinrichtung anmeldet, zahlt nach § 14a Energiewirtschaftsgesetz ein reduziertes Netzentgelt; mit einem intelligenten Stromzähler sind zudem dynamische Stromtarife möglich. Wärmepumpen mit dem Zeichen „Smart Grid Ready“ (SG Ready) sind auf diese Anforderungen vorbereitet. Informationen dazu: <a href=\"https://www.waermepumpe.de/normen-technik/sg-ready/\">SG Ready beim Bundesverband Wärmepumpe</a>."
+  }
+ },
+ "weiterlesen": [
+  {
+   "text": "Förderungen für den Heizungstausch",
+   "url": "https://energiewende-oberland.de/hp15531/Heizungstausch-Foerderungen.htm"
+  },
+  {
+   "text": "Energieberatung im Oberland",
+   "url": "https://energiewende-oberland.de/hp21935/Energieberatung.htm"
+  },
+  {
+   "text": "Welche Heizung passt zu mir? Alle Heizsysteme im Überblick",
+   "url": "https://energiewende-oberland.de/hp16119/Was-sind-meine-Ersatzoptionen.htm"
+  },
+  {
+   "text": "Sanierungs-Check",
+   "url": "https://energiewende-oberland.de/hp20787/Sanierungs-Checks.htm"
+  },
+  {
+   "text": "Oft gestellte Fragen zum Heizungstausch",
+   "url": "https://energiewende-oberland.de/hp16118/Oft-gestellte-Fragen.htm"
+  },
+  {
+   "text": "Startseite Heizungstausch und Wärmewende",
+   "url": "https://energiewende-oberland.de/hp15499/Heizungstausch.htm"
+  }
+ ],
+ "fussnoten": {
+  "1": "Nur mit Komfort- oder Einzelraumlüftung mit Wärmerückgewinnung erreichbar.",
+  "2": "Heizwärmebedarf: Wärme in kWh pro m² und Jahr allein für die Raumheizung, unabhängig von der Heizung. Nicht zu verwechseln mit der Effizienzklasse (A+ bis H) im Energieausweis.",
+  "3": "Auch passive Kühlung im Sommer möglich."
+ },
+ "systeme": [
+  {
+   "name": "Passivhaussystem",
+   "beschreibung": "Komfortlüftung mit Luftheizung",
+   "fussnote": "",
+   "erklaerung": "Als Passivhaussystem bezeichnet man ein Wärmepumpen-Kombigerät ohne anschließende wassergeführte Wärmeabgabe. Dieses System nutzt nur die Wärme der Fortluft (Luft, die ins Freie geht) für die Beheizung des Gebäudes und zur Warmwasser-Bereitung. Da die Wärme dem Gebäude nur über die Zuluft zugeführt wird, ist die Heizleistung dieses Systems eng begrenzt und nur für Passivhäuser geeignet. Bei einer Luftheizung ist trockene Luft nicht ganz zu vermeiden, da die Luftmenge aufgrund der Heizfunktion nicht optimal an die Nutzung angepasst werden kann.<br>Weitere Informationen dazu unter:<br><a href=\"https://www.xn--komfortlftung-3ob.at/einfamilienhaus/lueftung-und-heizsystem/\"> www.komfortlüftung.at</a>",
+   "bewertungen": [
+    {
+     "stufen": [
+      "sehr",
+      "gut",
+      "weniger"
+     ],
+     "erklaerung": "Die geringe Energiemenge, die für die Beheizung eines Passivhauses erforderlich ist, kann durch die Nacherwärmung der Zuluft in einer Komfort-Lüftungsanlage bereitgestellt werden. Allerdings sollte darauf geachtet werden, dass die Passivhauskriterien eingehalten werden. Ansonsten kann es zu Komforteinbußen durch zu hohe Zuluft-Temperaturen (über 52 °C) oder zu hohe Luftmengen (trockene Luft, Zugluft) oder zu niedrigen Raumtemperaturen kommen."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Es ist nicht möglich, ein Gebäude dieser Energieklasse ausschließlich über eine Komfort-Lüftungsanlage zu beheizen."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Es ist nicht möglich, ein Gebäude dieser Energieklasse ausschließlich über eine Komfort-Lüftungsanlage zu beheizen."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Es ist nicht möglich, ein Gebäude dieser Energieklasse ausschließlich über eine Komfort-Lüftungsanlage zu beheizen."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Es ist nicht möglich, ein Gebäude dieser Energieklasse ausschließlich über eine Komfort-Lüftungsanlage zu beheizen."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Es ist nicht möglich, ein Gebäude dieser Energieklasse ausschließlich über eine Komfort-Lüftungsanlage zu beheizen."
+    }
+   ],
+   "zusatz": [
+    "+",
+    "++",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Bauen und Sanieren",
+     "url": "https://energiewende-oberland.de/hp20212/Bauen-Sanieren.htm"
+    }
+   ]
+  },
+  {
+   "name": "Kombigerät",
+   "beschreibung": "Komfortlüftung + Wärmepumpenheizung; Wärmeverteilung mit Vorlauf bis ca. 55 °C",
+   "fussnote": "",
+   "erklaerung": "Ein Wärmepumpen-Kombigerät vereint in einem abgestimmten System sowohl die Lüftungsfunktion mit Rückgewinnung, als auch die Heizung (Kühlung) und Warmwasserbereitung. Alle wärme- und lüftungstechnischen Funktionen der Haustechnik sind damit in einem Gerät vereint. Es nutzt dabei nicht nur die Abluft als Wärmequelle, sondern zusätzlich auch die Außenluft oder die Erdwärme. An das Gebäude abgegeben wird die Wärme hauptsächlich über ein wassergeführtes Wärmeverteilsystem und nur zu einem geringen Ausmaß über die Zuluft (um diese mit komfortablen Temperaturen in die Räume einzubringen).<br>Weitere Informationen dazu unter:<br><a href=\"https://www.xn--komfortlftung-3ob.at/einfamilienhaus/lueftung-und-heizsystem/\"> www.komfortlüftung.at</a>",
+   "bewertungen": [
+    {
+     "stufen": [
+      "gut",
+      "sehr"
+     ],
+     "erklaerung": "In einem Kombigerät sind Komfort-Lüftung, Heizung und Warmwasserbereitung in einem Gerät platzsparend und kostengünstig vereint. In Kombination mit einem wassergeführten Wärmeabgabesystem (auf Niedertemperaturbasis) ist der Einsatz im Passivhaus sehr empfehlenswert."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "In einem Kombigerät sind Komfort-Lüftung, Heizung und Warmwasserbereitung in einem Gerät platzsparend und kostengünstig vereint. In Kombination mit einem wassergeführten Wärmeabgabesystem (auf Niedertemperaturbasis) ist der Einsatz im Niedrigstenergiehaus sehr empfehlenswert."
+    },
+    {
+     "stufen": [
+      "sehr",
+      "gut"
+     ],
+     "erklaerung": "In einem Kombigerät sind Komfort-Lüftung, Heizung und Warmwasserbereitung in einem Gerät platzsparend und kostengünstig vereint. In Kombination mit einem wassergeführten Wärmeabgabesystem (auf Niedertemperaturbasis) ist der Einsatz im Niedrigstenergiehaus sehr empfehlenswert."
+    },
+    {
+     "stufen": [
+      "gut",
+      "sinnlos"
+     ],
+     "erklaerung": "In einem Kombigerät sind Komfort-Lüftung, Heizung und Warmwasserbereitung in einem Gerät platzsparend und kostengünstig vereint. Durch die Kombination mit einem wassergeführten Wärmeabgabesystem (auf Niedertemperaturbasis), ist der Einsatz in einem Niedrigenergiehaus noch empfehlenswert. Das Kombigerät muss jedoch die nötige Leistung aufbringen können."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Kombigeräte sind – auch im sanierten – Altbau oder in Gebäuden mit höherem Energiebedarf nicht zu empfehlen."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Kombigeräte sind im Altbau oder in Gebäuden mit höherem Energiebedarf nicht zu empfehlen."
+    }
+   ],
+   "zusatz": [
+    "+",
+    "++",
+    "++"
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    "Kombigeräte können in Verbindung mit Strom- oder auch Wärme-Speichern so gesteuert werden, dass sie selbst produzierten PV-Strom oder erneuerbaren Strom aus dem Netz optimal nutzen. Wer seine Wärmepumpe beim Netzbetreiber als steuerbare Verbrauchseinrichtung anmeldet, zahlt nach § 14a Energiewirtschaftsgesetz ein reduziertes Netzentgelt. Mit einem intelligenten Stromzähler sind außerdem dynamische Stromtarife möglich, bei denen Strom in Zeiten mit viel Wind- und Sonnenstrom günstiger ist. Wärmepumpen mit dem Zeichen „Smart Grid Ready“ sind auf diese Anforderungen vorbereitet. Informationen dazu unter: <a href=\"https://www.waermepumpe.de/normen-technik/sg-ready/\">SG Ready beim Bundesverband Wärmepumpe</a>"
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Wärmepumpen",
+     "url": "https://energiewende-oberland.de/hp16152/Elektrische-Waermepumpen.htm"
+    },
+    {
+     "text": "Praxisbeispiele Wärmepumpen im Oberland",
+     "url": "https://energiewende-oberland.de/hp21981/Praxisbeispiele-Waermepumpen.htm"
+    }
+   ]
+  },
+  {
+   "name": "Erdreich-Wärmepumpe",
+   "beschreibung": "Wasser-Wärmeverteilung mit Vorlauf bis ca. 55 °C",
+   "fussnote": "3",
+   "erklaerung": "Bei Erdwärmepumpen kann die Wärmeentnahme entweder horizontal über Flächenkollektoren, in etwa 1,2 bis 2 m Tiefe, oder senkrecht über Erdwärmesonden, bis zu einer Tiefe von 200 m, erfolgen. Die Temperatur des Erdbodens ist über das Jahr mit etwa 7-12° C relativ konstant und liegt somit während der Heizperiode deutlich über der Außenlufttemperatur. Das bringt Vorteile hinsichtlich der Heizungseffizienz gegenüber einer Außenluftwärmepumpe. Erdwärmepumpen können Vorlauftemperaturen bis etwa 55 °C mit guter Effizienz bereitstellen (Jahresarbeitszahl über 3); je niedriger die Vorlauftemperatur, desto sparsamer arbeiten sie. Ideal sind große Wärmeabgabeflächen wie Fußboden- oder Wandheizungen, oft reichen aber auch größere Heizkörper. Flächenkollektoren eignen sich vor allem für Neubauten; im Bestand ist der Tiefbau dafür meist zu aufwendig, hier kommen eher Erdsonden in Frage.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "weniger",
+      "gut",
+      "sehr"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Beim Passivhaus bedeutet jedoch die Installation eines klassischen Wärmepumpensystems gegenüber einer Komfortlüftung mit Luftheizung oder einem Kombigerät eine unnötige Erhöhung der Investitionskosten. Daher wird im Passivhaus eine Erdreich-Wärmepumpe nur eingeschränkt empfohlen."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Erdreich-Wärmepumpen passen perfekt zu Niedrigstenergiehäusern. Optimal und energieeffizient arbeiten sie in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Erdreich-Wärmepumpen passen perfekt zu Niedrigstenergiehäusern. Optimal und energieeffizient arbeiten sie in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen."
+    },
+    {
+     "stufen": [
+      "sehr",
+      "gut"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Erdreich Wärmepumpen passen gut zu Niedrigenergiehäusern. Optimal und energieeffizient arbeiten sie in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen."
+    },
+    {
+     "stufen": [
+      "gut",
+      "weniger",
+      "nicht"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Zu Häusern mit erhöhtem Wärmebedarf passen Erdreich-Wärmepumpen nur bedingt, wenn diese Vorlauftemperaturen über 55 °C brauchen. Dann arbeitet die Wärmepumpe weniger effizient, was sich am Jahresende in höheren Stromkosten zeigt. Reichen dagegen niedrige Vorlauftemperaturen, etwa mit Flächenheizung oder größeren Heizkörpern, ist sie gut geeignet. Im Bestand kommen meist Erdsonden in Frage, denn für Flächenkollektoren ist der Tiefbau hier in der Regel zu aufwendig."
+    },
+    {
+     "stufen": [
+      "nicht"
+     ],
+     "erklaerung": "Für unsanierte Altbauten werden Erdreich-Wärmepumpen von der Energiewende Oberland nicht empfohlen. Solche Häuser brauchen oft Vorlauftemperaturen über 55 °C, um die Räume ausreichend zu erwärmen. Dann arbeitet die Wärmepumpe nicht mehr effizient, was sich am Jahresende in deutlich höheren Stromkosten zeigt. Werden zuerst Dach, Fenster oder Fassade saniert oder einzelne Heizkörper vergrößert, sinkt die nötige Vorlauftemperatur, und eine Wärmepumpe kann wieder eine gute Wahl sein."
+    }
+   ],
+   "zusatz": [
+    "+",
+    "++",
+    "++"
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    "Erdreich-Wärmepumpen können in Verbindung mit Strom- oder Wärme-Speichern so gesteuert werden, dass sie selbst produzierten PV-Strom oder erneuerbaren Strom aus dem Netz optimal nutzen. Wer seine Wärmepumpe beim Netzbetreiber als steuerbare Verbrauchseinrichtung anmeldet, zahlt nach § 14a Energiewirtschaftsgesetz ein reduziertes Netzentgelt. Mit einem intelligenten Stromzähler sind außerdem dynamische Stromtarife möglich, bei denen Strom in Zeiten mit viel Wind- und Sonnenstrom günstiger ist. Wärmepumpen mit dem Zeichen „Smart Grid Ready“ sind auf diese Anforderungen vorbereitet. Informationen dazu unter: <a href=\"https://www.waermepumpe.de/normen-technik/sg-ready/\">SG Ready beim Bundesverband Wärmepumpe</a>"
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Wärmepumpen",
+     "url": "https://energiewende-oberland.de/hp16152/Elektrische-Waermepumpen.htm"
+    },
+    {
+     "text": "Praxisbeispiele Wärmepumpen im Oberland",
+     "url": "https://energiewende-oberland.de/hp21981/Praxisbeispiele-Waermepumpen.htm"
+    },
+    {
+     "text": "Standortcheck Wärmepumpe im Energie-Atlas Bayern (externe Seite)",
+     "url": "https://www.karten.energieatlas.bayern.de/start/?c=677751,5422939&z=7&r=0&l=atkis&comp=standort&mid=0"
+    }
+   ]
+  },
+  {
+   "name": "Grundwasser-Wärmepumpe",
+   "beschreibung": "Wasser-Wärmeverteilung mit Vorlauf bis ca. 55 °C",
+   "fussnote": "3",
+   "erklaerung": "Grundwasser-Wärmepumpen entziehen dem Wasser aus mehreren Metern Tiefe die Wärme. Sie arbeiten aufgrund der relativ hohen und über die gesamte Heizsaison konstanten Temperatur des Grundwassers (entsprechend den regionalen Gegebenheiten um ca. 10 °C) sehr effizient. Benötigt werden zwei Brunnen: ein Förderbrunnen (auch Saugbrunnen), der das Grundwasser entnimmt, und ein Schluckbrunnen, der es abgekühlt in den Untergrund zurückgibt. Grundwasser-Wärmepumpen können Vorlauftemperaturen bis etwa 55 °C mit guter Effizienz bereitstellen; am sparsamsten arbeiten sie mit Fußboden-, Wand- oder Deckenheizungen bzw. groß ausgelegten Heizkörpern. Im Sommer kann die Wärmepumpe auch zur passiven Kühlung, also ohne dass der Kompressor in Betrieb ist, genutzt werden. Die (Winter-)Heizflächen im Gebäude werden dabei als Kühlflächen genutzt.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "weniger",
+      "gut"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Beim Passivhaus bedeutet jedoch die Installation eines klassischen Wärmepumpensystems gegenüber einer Komfortlüftung mit Luftheizung oder einem Kombigerät eine unnötige Erhöhung der Investitionskosten. Daher wird für das Passivhaus eine Grundwasser-Wärmepumpe nur eingeschränkt empfohlen."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Grundwasser-Wärmepumpen passen gut zu Niedrigstenergiehäusern. Optimal und energieeffizient arbeiten sie in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen."
+    },
+    {
+     "stufen": [
+      "gut",
+      "sehr"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Grundwasser-Wärmepumpen passen gut zu Niedrigstenergiehäusern. Optimal und energieeffizient arbeiten sie in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen."
+    },
+    {
+     "stufen": [
+      "sehr",
+      "gut"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Grundwasser-Wärmepumpen passen sehr gut zu Niedrigenergiehäusern. Optimal und energieeffizient arbeiten sie in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen."
+    },
+    {
+     "stufen": [
+      "gut",
+      "weniger",
+      "nicht"
+     ],
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Zu Häusern mit erhöhtem Wärmebedarf passen Grundwasser-Wärmepumpen nur bedingt, wenn diese Vorlauftemperaturen über 55 °C brauchen. Dann arbeitet die Wärmepumpe weniger effizient, was sich am Jahresende in höheren Stromkosten zeigt. Reichen dagegen niedrige Vorlauftemperaturen, etwa mit Flächenheizung oder größeren Heizkörpern, ist sie gut geeignet."
+    },
+    {
+     "stufen": [
+      "nicht"
+     ],
+     "erklaerung": "Für unsanierte Altbauten sind Grundwasser-Wärmepumpen nicht zu empfehlen. Solche Häuser brauchen oft Vorlauftemperaturen über 55 °C, um die Räume ausreichend zu erwärmen. Dann arbeitet die Wärmepumpe nicht mehr effizient, was sich am Jahresende in deutlich höheren Stromkosten zeigt. Werden zuerst Dach, Fenster oder Fassade saniert oder einzelne Heizkörper vergrößert, sinkt die nötige Vorlauftemperatur, und eine Wärmepumpe kann wieder eine gute Wahl sein."
+    }
+   ],
+   "zusatz": [
+    "+",
+    "++",
+    "++"
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    "Grundwasser-Wärmepumpen können in Verbindung mit Strom- oder Wärme-Speichern so gesteuert werden, dass sie selbst produzierten PV-Strom oder erneuerbaren Strom aus dem Netz optimal nutzen. Wer seine Wärmepumpe beim Netzbetreiber als steuerbare Verbrauchseinrichtung anmeldet, zahlt nach § 14a Energiewirtschaftsgesetz ein reduziertes Netzentgelt. Mit einem intelligenten Stromzähler sind außerdem dynamische Stromtarife möglich, bei denen Strom in Zeiten mit viel Wind- und Sonnenstrom günstiger ist. Wärmepumpen mit dem Zeichen „Smart Grid Ready“ sind auf diese Anforderungen vorbereitet. Informationen dazu unter: <a href=\"https://www.waermepumpe.de/normen-technik/sg-ready/\">SG Ready beim Bundesverband Wärmepumpe</a>"
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Wärmepumpen",
+     "url": "https://energiewende-oberland.de/hp16152/Elektrische-Waermepumpen.htm"
+    },
+    {
+     "text": "Praxisbeispiele Wärmepumpen im Oberland",
+     "url": "https://energiewende-oberland.de/hp21981/Praxisbeispiele-Waermepumpen.htm"
+    },
+    {
+     "text": "Standortcheck Wärmepumpe im Energie-Atlas Bayern (externe Seite)",
+     "url": "https://www.karten.energieatlas.bayern.de/start/?c=677751,5422939&z=7&r=0&l=atkis&comp=standort&mid=0"
+    }
+   ]
+  },
+  {
+   "name": "Außenluft-Wärmepumpe",
+   "beschreibung": "Wasser-Wärmeverteilung mit Vorlauf bis ca. 55 °C",
+   "fussnote": "",
+   "erklaerung": "Außenluft-Wärmepumpen entziehen der Umgebungsluft die Wärme. Daher können diese Systeme sehr einfach installiert werden. Zu beachten sind jedoch die <a href=\"https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/heizen-bauen/waermepumpe#gewusst-wie\">Schallemissionen</a> zu den Nachbarn. Die Effizienz einer Außenluft-Wärmepumpe fällt mit sinkenden Außentemperaturen. Daher benötigen diese Systeme oft eine zusätzliche Heizung für kalte Tage. Der Fachausdruck dafür lautet „Bivalentes Heizsystem“. Aus Effizienz- und (Strom-)Kostengründen empfiehlt sich dringend, dass Außenluft-Wärmepumpen ausschließlich in Kombination mit Niedertemperatur-Wärmeabgabesystemen wie Fußboden-, Wand- oder Deckenheizungen bzw. Niedertemperatur-Radiatoren zum Einsatz kommen.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Ein Passivhaus braucht nur sehr wenig Heizwärme, sodass eine kleine Außenluft-Wärmepumpe genügt und mit niedrigen Vorlauftemperaturen sehr effizient arbeitet. Gegenüber einer Komfortlüftung mit Luftheizung oder einem Kombigerät ist ein wassergeführtes Wärmeabgabesystem zwar teurer, dafür lassen sich Heizung und Warmwasser flexibel und komfortabel versorgen. Durch eine sorgfältige Planung lassen sich störende Geräusche für die Nachbarn vermeiden."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Außenluft-Wärmepumpen passen sehr gut zu Niedrigstenergiehäusern. Optimal und energieeffizient arbeiten sie aber nur in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen. Durch eine sehr gute Planung können störende Geräuschentwicklungen während des Betriebs und somit unnötige Diskussionen mit den Nachbarn vermieden werden."
+    },
+    {
+     "stufen": [
+      "sehr",
+      "gut"
+     ],
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Außenluft-Wärmepumpen passen sehr gut zu Niedrigstenergiehäusern. Optimal und energieeffizient arbeiten sie aber nur in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen. Durch eine sehr gute Planung können störende Geräuschentwicklungen während des Betriebs und somit unnötige Diskussionen mit den Nachbarn vermieden werden."
+    },
+    {
+     "stufen": [
+      "gut",
+      "weniger",
+      "nicht"
+     ],
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist, am besten mit Flächenheizungen oder groß ausgelegten Heizkörpern. Zu Niedrigenergiehäusern passen sie gut. Fordert das Wärmeabgabesystem jedoch Vorlauftemperaturen über 55 °C, arbeiten Außenluft-Wärmepumpen nicht mehr effizient, was sich am Jahresende in höheren Stromkosten zeigt. Je leistungsstärker die Anlage sein muss, desto wichtiger ist außerdem eine sorgfältige Planung, damit die Geräusche die Nachbarn nicht stören."
+    },
+    {
+     "stufen": [
+      "nicht"
+     ],
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. Für Altbauten werden sie von der Energiewende Oberland nicht empfohlen, wenn das Wärmeabgabesystem Vorlauftemperaturen über 55 °C braucht, was bei Altbauten oft der Fall ist. Dann arbeiten sie nicht mehr effizient, was sich am Jahresende in hohen Stromkosten zeigt, und je leistungsstärker die Anlage sein muss, desto kritischer werden die Geräusche für die Nachbarn. Werden zuerst Dach, Fenster oder Fassade saniert oder einzelne Heizkörper vergrößert, sinkt die nötige Vorlauftemperatur, und eine Wärmepumpe kann wieder eine gute Wahl sein."
+    },
+    {
+     "stufen": [
+      "nicht"
+     ],
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. Für Altbauten werden sie von der Energiewende Oberland nicht empfohlen, wenn das Wärmeabgabesystem Vorlauftemperaturen über 55 °C braucht, was bei Altbauten oft der Fall ist. Dann arbeiten sie nicht mehr effizient, was sich am Jahresende in hohen Stromkosten zeigt, und je leistungsstärker die Anlage sein muss, desto kritischer werden die Geräusche für die Nachbarn. Werden zuerst Dach, Fenster oder Fassade saniert oder einzelne Heizkörper vergrößert, sinkt die nötige Vorlauftemperatur, und eine Wärmepumpe kann wieder eine gute Wahl sein."
+    }
+   ],
+   "zusatz": [
+    "+",
+    "++",
+    "++"
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    "Außenluft-Wärmepumpen können in Verbindung mit Strom- oder Wärme-Speichern so gesteuert werden, dass sie selbst produzierten PV-Strom oder erneuerbaren Strom aus dem Netz optimal nutzen. Wer seine Wärmepumpe beim Netzbetreiber als steuerbare Verbrauchseinrichtung anmeldet, zahlt nach § 14a Energiewirtschaftsgesetz ein reduziertes Netzentgelt. Mit einem intelligenten Stromzähler sind außerdem dynamische Stromtarife möglich, bei denen Strom in Zeiten mit viel Wind- und Sonnenstrom günstiger ist. Wärmepumpen mit dem Zeichen „Smart Grid Ready“ sind auf diese Anforderungen vorbereitet. Informationen dazu unter: <a href=\"https://www.waermepumpe.de/normen-technik/sg-ready/\">SG Ready beim Bundesverband Wärmepumpe</a>"
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Wärmepumpen",
+     "url": "https://energiewende-oberland.de/hp16152/Elektrische-Waermepumpen.htm"
+    },
+    {
+     "text": "Praxisbeispiele Wärmepumpen im Oberland",
+     "url": "https://energiewende-oberland.de/hp21981/Praxisbeispiele-Waermepumpen.htm"
+    }
+   ]
+  },
+  {
+   "name": "Pellets-Zentralheizung",
+   "beschreibung": "mit Pufferspeicher",
+   "fussnote": "",
+   "erklaerung": "Holzpellets sind kleine Presslinge aus naturbelassenen Säge- und Hobelspänen. Sie sind ein genormter Brennstoff mit gleichbleibender Qualität, erkennbar zum Beispiel am Zertifikat ENplus A1. Eine Pelletheizung arbeitet vollautomatisch: Eine Förderschnecke oder ein Saugsystem bringt die Pellets aus dem Lagerraum oder einem Gewebetank in den Kessel, Zündung und Leistung regelt die Steuerung. Für den Jahresvorrat braucht es einen trockenen Lagerraum, die Lieferung kommt per Silowagen. Bis auf das Leeren des Aschebehälters wenige Male im Jahr ist kaum Aufwand nötig. Ein Pufferspeicher verlängert die Laufzeiten des Kessels und senkt so die Emissionen. Eine saubere Verbrennung ist gegeben, wenn der Kessel die Grenzwerte der 1. Bundes-Immissionsschutzverordnung (1. BImSchV, Stufe 2) einhält. Stammt das Holz aus nachhaltiger Forstwirtschaft, heizt man mit Pellets deutlich klimafreundlicher als mit Öl oder Gas.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "weniger",
+      "gut"
+     ],
+     "erklaerung": "Pelletsheizungen ermöglichen ein komfortables und automatisches Heizen. Lediglich der Aschebehälter ist wenige Male im Jahr zu entleeren. Pellets sind ein normierter Brennstoff. Sie werden im Nahbereich der Heizungsanlage gelagert und über Schnecken oder „Saugfördersysteme“ (bis zu 15 m) in den Kessel gefördert. In Niedrigstenergiehäusern ist zumeist die Installation eines Pufferspeichers erforderlich, um die Ein- und Ausschaltzyklen im sehr niedrigen Leistungsbereich zu minimieren und so eine effiziente und kostengünstige Verbrennung sicherzustellen."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Pelletheizungen arbeiten automatisch und sind wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Sie können ihre Heizleistung recht flexibel dem Bedarf anpassen. Für Niedrigstenergiegebäude werden sie von der Energiewende Oberland aber nur bedingt empfohlen, weil die am Markt verfügbaren Kessel meistens zu groß sind und entsprechend hohe Investitionskosten verursachen."
+    },
+    {
+     "stufen": [
+      "gut",
+      "sehr"
+     ],
+     "erklaerung": "Pelletheizungen arbeiten automatisch und sind wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Ab diesem Dämmstandard sind sie nicht nur aus ökologischer, sondern auch aus ökonomischer Sicht eine ausgesprochen sinnvolle und empfehlenswerte Alternative. Eine Pelletsheizung kann ohne Effizienzverlust auch hohe Vorlauftemperaturen bereitstellen, weshalb man an kein spezielles Wärmeabgabesystem gebunden ist."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Pelletheizungen arbeiten automatisch und sind wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Für Niedrigenergiehäuser sind sie sowohl aus ökologischer, als auch aus ökonomischer Sicht eine ausgesprochen sinnvolle und empfehlenswerte Alternative. Eine Pelletsheizung kann ohne Effizienzverlust auch hohe Vorlauftemperaturen bereitstellen, weshalb man an kein spezielles Wärmeabgabesystem gebunden ist. Bei eher knapp ausgelegter Kesselleistung kann auf einen Pufferspeicher verzichtet werden, da die Kessel ihre Heizleistung mit hoher Effizienz weit reduzieren und so energie- und kosteneffizient betrieben werden können."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Pelletheizungen arbeiten automatisch und verursachen nur geringe CO2-Emissionen. Für solide gedämmte Bestandsgebäude sind sie aus ökologischer wie aus wirtschaftlicher Sicht eine sehr empfehlenswerte Lösung. Eine Pelletheizung stellt ohne Effizienzverlust auch höhere Vorlauftemperaturen bereit, sodass die vorhandenen Heizkörper meist weiter genutzt werden können. Bei knapp ausgelegter Kesselleistung kann auf einen Pufferspeicher verzichtet werden, da moderne Kessel ihre Leistung weit herunterregeln und so energie- und kosteneffizient arbeiten."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Pelletheizungen arbeiten automatisch und verursachen nur geringe CO2-Emissionen. Gerade in älteren, wenig gedämmten Häusern spielen sie ihre Stärken aus: Sie stellen ohne Effizienzverlust auch die hohen Vorlauftemperaturen bereit, die ältere Heizkörper brauchen. Der höhere Wärmebedarf bedeutet allerdings mehr Brennstoff und einen größeren Lagerraum. Es lohnt sich daher, Dämmmaßnahmen zu prüfen, am besten vor oder zusammen mit dem Heizungstausch; dann kann auch der Kessel kleiner ausfallen."
+    }
+   ],
+   "zusatz": [
+    "++",
+    "++",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Pelletheizungen",
+     "url": "https://energiewende-oberland.de/hp16144/Biomasse-Heizkessel-fuer-Holzpellets.htm"
+    }
+   ]
+  },
+  {
+   "name": "Scheitholzvergaser-Zentralheizung",
+   "beschreibung": "mit Pufferspeicher",
+   "fussnote": "",
+   "erklaerung": "Mit selbst gemachtem Holz aus dem eigenen Wald heizt man konkurrenzlos günstig. Aber auch ofenfertig gekauftes Holz zählt zu den günstigsten Brennstoffen am Markt. Die moderne Holzheiztechnologie sorgt dafür, dass das Heizen mit Holz komfortabel und sauber ist. Holzvergaserkessel arbeiten mit Gebläsen zur Kontrolle der Luftzufuhr, haben einen großen Füllraum, oft wird automatisch gezündet und die Regelung gibt an, mit wie viel Brennstoff der Kesselraum angefüllt werden soll, damit der Pufferspeicher optimal beschickt wird. Eine saubere Verbrennung ist gegeben, wenn der Kessel die Grenzwerte der 1. Bundes-Immissionsschutzverordnung (1. BImSchV, Stufe 2) einhält.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "sinnlos",
+      "gut"
+     ],
+     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Für Gebäude mit sehr geringem Energiebedarf sind die am Markt erhältlichen Kessel eher zu groß und daher nur eingeschränkt zu empfehlen. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann viel Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da bei Niedrigstenergiegebäuden selbst im kältesten Winter nur alle zwei bis drei Tage nachgeheizt werden muss."
+    },
+    {
+     "stufen": [
+      "gut",
+      "sehr"
+     ],
+     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Für Gebäude mit sehr geringem Energiebedarf sind die am Markt erhältlichen Kessel eher zu groß und daher nur eingeschränkt zu empfehlen. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann viel Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da bei Niedrigstenergiegebäuden selbst im kältesten Winter nur alle zwei bis drei Tage nachgeheizt werden muss."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Für Gebäude mit sehr geringem Energiebedarf sind die am Markt erhältlichen Kessel eher zu groß und daher nur eingeschränkt zu empfehlen. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann die erzeugte Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da bei Niedrigstenergiegebäuden selbst im kältesten Winter nur alle zwei bis drei Tage nachgeheizt werden muss."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Sie können ohne Effizienzverlust auch hohe Vorlauftemperaturen bereitstellen, weshalb man an kein spezielles Wärmeabgabesystem gebunden ist und deshalb nur der Komfort den Einsatzbereich einschränkt. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann die erzeugte Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da der Kessel auch überdimensioniert werden kann und selbst im kältesten Winter nicht jeden Tag nachgeheizt werden muss."
+    },
+    {
+     "stufen": [
+      "sehr",
+      "gut"
+     ],
+     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Sie können ohne Effizienzverlust auch hohe Vorlauftemperaturen bereitstellen, weshalb man an kein spezielles Wärmeabgabesystem gebunden ist und deshalb nur der Komfort den Einsatzbereich einschränkt. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann die erzeugte Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da idealerweise nur ein Mal am Tag nachgeheizt werden muss. Je mehr Energie ein Gebäude jedoch benötigt, desto öfter muss nachgeheizt werden, was den Komfort einschränkt und den Einsatzbereich dieses Heizungssystems limitiert."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO2-Emission grundsätzlich zu empfehlen. Sie können ohne Effizienzverlust auch hohe Vorlauftemperaturen bereitstellen, weshalb man an kein spezielles Wärmeabgabesystem gebunden ist und deshalb nur der Komfort den Einsatzbereich einschränkt. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann die erzeugte Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da idealerweise nur ein Mal am Tag nachgeheizt werden muss. Je mehr Energie ein Gebäude jedoch benötigt, desto öfter muss nachgeheizt werden, was den Komfort einschränkt und den Einsatzbereich dieses Heizungssystems limitiert."
+    }
+   ],
+   "zusatz": [
+    "++",
+    "+",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Scheitholzheizungen",
+     "url": "https://energiewende-oberland.de/hp16122/Biomasse-Heizkessel-fuer-Scheitholz.htm"
+    }
+   ]
+  },
+  {
+   "name": "Nahwärme/Fernwärme",
+   "beschreibung": "auf Basis regenerativer Wärmeerzeuger oder Abwärme",
+   "fussnote": "",
+   "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt viele Vorteile: 100 Prozent Verfügbarkeit, nie mehr eine Investition in einen neuen Heizkessel, keine laufenden Kosten für Service und Wartung, freier Platz im Heizungsraum und eine Abrechnung nach tatsächlichem Verbrauch.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt sehr hohen Komfort, benötigt im Haus sehr wenig Platz und ist praktisch wartungsfrei. Wird die Wärme aus Biomasse erzeugt, ist auch der CO2-Ausstoß sehr gering. Beim Passivhaus ist die Wärmeabnahmemenge jedoch so gering, dass der Anschluss an ein Nah-/Fernwärmenetz und die Installation eines wassergeführten Wärmeabgabesystems – gegenüber einer Komfortlüftung mit Luftheizung oder einem Kombigerät – zumeist weder für den Hauseigentümer noch für den Wärmelieferanten wirtschaftlich ist."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt sehr hohen Komfort, benötigt im Haus sehr wenig Platz und ist praktisch wartungsfrei. Wird die Wärme aus Biomasse erzeugt, ist auch der CO2-Ausstoß sehr gering. Beim Niedrigstenergiehaus ist die Wärmeabnahmemenge so gering, dass der Anschluss an ein Nah-/Fernwärmenetz zumeist weder für den Wärmebezieher, noch für den Wärmelieferanten wirtschaftlich ist."
+    },
+    {
+     "stufen": [
+      "gut",
+      "sehr"
+     ],
+     "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt sehr hohen Komfort, benötigt im Haus sehr wenig Platz und ist praktisch wartungsfrei. Wird die Wärme aus Biomasse erzeugt, ist auch der CO2-Ausstoß sehr gering. Gebäude mit höherem Heizwärmebedarf sind perfekt für den Anschluss an ein Wärmenetz geeignet. Da die Wärme auch mit entsprechend hohen Vorlauftemperaturen angeboten wird, kann praktisch jedes Wärmeabgabesystem mit der richtigen Temperatur bedient werden. Je mehr Gebäude an ein Nah-/Fernwärme-Netz angeschlossen sind, desto höher ist die Effizienz des Gesamtnetzes und umso günstiger kann die Wärme angeboten werden."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt sehr hohen Komfort, benötigt im Haus sehr wenig Platz und ist praktisch wartungsfrei. Wird die Wärme aus Biomasse erzeugt, ist auch der CO2-Ausstoß sehr gering. Gebäude mit höherem Heizwärmebedarf sind perfekt für den Anschluss an ein Wärmenetz geeignet. Da die Wärme auch mit entsprechend hohen Vorlauftemperaturen angeboten wird, kann praktisch jedes Wärmeabgabesystem mit der richtigen Temperatur bedient werden. Je mehr Gebäude an ein Nah-/Fernwärme-Netz angeschlossen sind, desto höher ist die Effizienz des Gesamtnetzes und umso günstiger kann die Wärme angeboten werden."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt sehr hohen Komfort, benötigt im Haus sehr wenig Platz und ist praktisch wartungsfrei. Wird die Wärme aus Biomasse erzeugt, ist auch der CO2-Ausstoß sehr gering. Gebäude mit höherem Heizwärmebedarf sind perfekt für den Anschluss an ein Wärmenetz geeignet. Da die Wärme auch mit entsprechend hohen Vorlauftemperaturen angeboten wird, kann praktisch jedes Wärmeabgabesystem mit der richtigen Temperatur bedient werden. Je mehr Gebäude an ein Nah-/Fernwärme-Netz angeschlossen sind, desto höher ist die Effizienz des Gesamtnetzes und umso günstiger kann die Wärme angeboten werden."
+    },
+    {
+     "stufen": [
+      "sehr"
+     ],
+     "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt sehr hohen Komfort, benötigt im Haus sehr wenig Platz und ist praktisch wartungsfrei. Wird die Wärme aus Biomasse erzeugt, ist auch der CO2-Ausstoß sehr gering. Gebäude mit höherem Heizwärmebedarf sind perfekt für den Anschluss an ein Wärmenetz geeignet. Da die Wärme auch mit entsprechend hohen Vorlauftemperaturen angeboten wird, kann praktisch jedes Wärmeabgabesystem mit der richtigen Temperatur bedient werden. Je mehr Gebäude an ein Nah-/Fernwärme-Netz angeschlossen sind, desto höher ist die Effizienz des Gesamtnetzes und umso günstiger kann die Wärme angeboten werden."
+    }
+   ],
+   "zusatz": [
+    "+",
+    "++",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Nah- und Fernwärme",
+     "url": "https://energiewende-oberland.de/hp16158/Nah-Fernwaerme-auf-Basis-Erneuerbarer-Energien.htm"
+    },
+    {
+     "text": "Videos zur Wärmewende, auch zu Dorfheizungen",
+     "url": "https://energiewende-oberland.de/hp17208/Videos-zur-Waermewende.htm"
+    }
+   ],
+   "hinweis": {
+    "titel": "Gibt es bei mir ein Wärmenetz?",
+    "text": "Fragen Sie bei Ihrer Gemeinde oder Ihrem örtlichen Energieversorger nach. Viele Gemeinden im Oberland erstellen derzeit ihre <a href=\"https://kompetenzzentrum-energie.info/hp1530/Kommunale-Waermeplanung.htm\">kommunale Wärmeplanung</a>. Sie zeigt, in welchen Gebieten ein Wärmenetz sinnvoll ist oder geplant wird.<br><br>Auch wenn es noch kein Netz gibt: Tun sich mehrere Nachbarn, ein Ortsteil oder Betriebe zusammen, kann ein neues Nahwärmenetz entstehen, etwa als Dorfheizung oder Genossenschaft."
+   }
+  },
+  {
+   "name": "Kaminofen (Scheitholz/Pellets) / Kachelofen",
+   "beschreibung": "Ganzhausheizung mit Pufferspeicher",
+   "fussnote": "",
+   "erklaerung": "Ein Kamin- oder Kachelofen kann, wenn er mit einer entsprechenden Wassertasche ausgestattet ist, als Zentralheizung mit einer Radiator- oder Fußbodenheizung betrieben und zur Warmwasserbereitung genutzt werden. Dabei wird ein Teil der Wärme direkt in den Raum und der Rest in einen Pufferspeicher abgegeben. Beide Systeme können als Scheitholz- oder Pelletheizung ausgeführt werden. Wichtig ist, dass der Aufstellungsort und das Verhältnis von Strahlungs- und Heizungsenergie richtig gewählt werden, damit es möglichst zu keiner Überwärmung im Raum kommt. Es ist notwendig, für eine raumluftunabhängige Verbrennung zu sorgen, weil die Gebäude meist so dicht gebaut sind, dass nicht genügend Verbrennungsluft zur Verfügung steht oder ein Lüftungssystem gestört würde. Die Verbrennungsluft kann entweder über einen geeigneten Kamin oder über eine separate Zuleitung zugeführt werden.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Ein Kamin- oder Kachelofen kann auch als Zentralheizung mit einer Radiator- oder Fußbodenheizung betrieben werden. Dabei wird ein Teil der Wärme direkt in den Raum und der Rest in einen Pufferspeicher abgegeben. Es ist notwendig, für eine raumluftunabhängige Verbrennung zu sorgen. Die Verbrennungsluft kann entweder über einen geeigneten Kamin oder über eine separate Zuleitung zugeführt werden."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Ein Kamin- oder Kachelofen kann auch als Zentralheizung mit einer Radiator- oder Fußbodenheizung betrieben werden. Dabei wird ein Teil der Wärme direkt in den Raum und der Rest in einen Pufferspeicher abgegeben. Es ist notwendig, für eine raumluftunabhängige Verbrennung zu sorgen. Die Verbrennungsluft kann entweder über einen geeigneten Kamin oder über eine separate Zuleitung zugeführt werden."
+    },
+    {
+     "stufen": [
+      "gut",
+      "sehr"
+     ],
+     "erklaerung": "Ein Kamin- oder Kachelofen kann auch als Zentralheizung mit einer Radiator- oder Fußbodenheizung betrieben werden. Dabei wird ein Teil der Wärme direkt in den Raum und der Rest in einen Pufferspeicher abgegeben. Es ist notwendig, für eine raumluftunabhängige Verbrennung zu sorgen. Die Verbrennungsluft kann entweder über einen geeigneten Kamin oder über eine separate Zuleitung zugeführt werden."
+    },
+    {
+     "stufen": [
+      "sehr",
+      "gut"
+     ],
+     "erklaerung": "Ein Kamin- oder Kachelofen kann auch als Zentralheizung mit einer Radiator- oder Fußbodenheizung betrieben werden. Dabei wird ein Teil der Wärme direkt in den Raum und der Rest in einen Pufferspeicher abgegeben. Es ist notwendig, für eine raumluftunabhängige Verbrennung zu sorgen. Die Verbrennungsluft kann entweder über einen geeigneten Kamin oder über eine separate Zuleitung zugeführt werden."
+    },
+    {
+     "stufen": [
+      "gut",
+      "sinnlos"
+     ],
+     "erklaerung": "Ein Kamin- oder Kachelofen, der als wassergeführte Zentralheizung betrieben wird, hat eine begrenzte Heizleistung und kann daher Gebäude mit einem höheren Energiebedarf oft nicht ausreichend mit Wärme versorgen. Außerdem nimmt der Komfort ab, je öfter eingeheizt oder Brennstoff nachgefüllt werden muss."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Ein Kamin- oder Kachelofen, der als wassergeführte Zentralheizung betrieben wird, hat eine begrenzte Heizleistung und kann daher Gebäude mit einem höheren Energiebedarf oft nicht ausreichend mit Wärme versorgen. Außerdem nimmt der Komfort ab, je öfter eingeheizt oder Brennstoff nachgefüllt werden muss."
+    }
+   ],
+   "zusatz": [
+    "++",
+    "+",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Holzheizungen",
+     "url": "https://energiewende-oberland.de/hp16146/Biomasse-Heizsysteme-mit-Holzhackschnitzeln.htm"
+    },
+    {
+     "text": "So funktionieren Pelletheizungen",
+     "url": "https://energiewende-oberland.de/hp16144/Biomasse-Heizkessel-fuer-Holzpellets.htm"
+    }
+   ]
+  },
+  {
+   "name": "Kaminofen- / Kachelofen-Ganzhausheizung",
+   "beschreibung": "ohne wassergeführtes Wärmeabgabesystem",
+   "fussnote": "",
+   "erklaerung": "Ein klassischer Kamin- oder Kachelofen gibt die Wärme direkt an den umschließenden Raum ab. Beide Systeme können als Scheitholz- oder Pelletsheizung ausgeführt werden. Die Installation eines klassischen Kaminofens verursacht nur geringe Investitionskosten. Es ist zu bedenken, dass die Warmwasserbereitung mit einem eigenen System (am besten mit einer Solaranlage) erfolgen muss.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Im Passivhaus mit offenem Grundriss kann ein klassischer Kamin- oder Kachelofen, ohne wassergeführte Wärmeverteilung, als Ganzhausheizung gut funktionieren. Der erfolgreiche Einsatz dieser Heizsysteme hängt von einer genauen Planung und von sehr viel Erfahrung ab. Die große Herausforderung hierbei liegt in einer gleichmäßigen Wärmeverteilung im gesamten Gebäude. Ideal ist eine Kombination mit einer Komfortlüftung mit Wärmerückgewinnung. Für die Verbrennung ist eine raumluftunabhängige Luftzuführung notwendig."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Im Niedrigstenergiehaus mit offenem Grundriss kann ein klassischer Kamin- oder Kachelofen, ohne wassergeführte Wärmeverteilung, als Ganzhausheizung gut funktionieren. Der erfolgreiche Einsatz dieser Heizsysteme hängt von einer genauen Planung und von sehr viel Erfahrung ab. Die große Herausforderung hierbei liegt in einer gleichmäßigen Wärmeverteilung im gesamten Gebäude. Ideal ist eine Kombination mit einer Komfortlüftung mit Wärmerückgewinnung. Für die Verbrennung ist eine raumluftunabhängige Luftzuführung notwendig"
+    },
+    {
+     "stufen": [
+      "gut",
+      "weniger"
+     ],
+     "erklaerung": "Im Niedrigstenergiehaus mit offenem Grundriss kann ein klassischer Kamin- oder Kachelofen, ohne wassergeführte Wärmeverteilung, als Ganzhausheizung gut funktionieren. Eine gleichmäßige Wärmeverteilung im gesamten Gebäude ist mit höher werdendem Energieverbrauch jedoch immer schwieriger zu gewährleisten. Der erfolgreiche Einsatz dieser Heizsysteme hängt daher von einer genauen Planung und von sehr viel Erfahrung ab. Ideal ist eine Kombination mit einer Komfortlüftung mit Wärmerückgewinnung. Für die Verbrennung ist eine raumluftunabhängige Luftzuführung notwendig"
+    },
+    {
+     "stufen": [
+      "weniger",
+      "sinnlos"
+     ],
+     "erklaerung": "Im Niedrigenergiehaus mit offenem Grundriss kann ein klassischer Kamin- oder Kachelofen, ohne wassergeführte Wärmeverteilung, als Ganzhausheizung gut funktionieren. Eine gleichmäßige Wärmeverteilung im gesamten Gebäude ist mit höher werdendem Energieverbrauch jedoch immer schwieriger zu gewährleisten. Der erfolgreiche Einsatz dieser Heizsysteme hängt daher von einer genauen Planung und von sehr viel Erfahrung ab. Ideal ist eine Kombination mit einer Komfortlüftung mit Wärmerückgewinnung. Für die Verbrennung ist eine raumluftunabhängige Luftzuführung notwendig."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Ein klassischer Kamin- oder Kachelofen, ohne wassergeführte Wärmeverteilung, ist als Ganzhausheizung für Gebäude mit hohem Energiebedarf nicht zu empfehlen. Eine gleichmäßige Wärmeverteilung im gesamten Gebäude ist nicht zu gewährleisten."
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Ein klassischer Kamin- oder Kachelofen, ohne wassergeführte Wärmeverteilung, ist als Ganzhausheizung für Gebäude mit hohem Energiebedarf nicht zu empfehlen. Eine gleichmäßige Wärmeverteilung im gesamten Gebäude ist nicht zu gewährleisten."
+    }
+   ],
+   "zusatz": [
+    "+",
+    "++",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "So funktionieren Holzheizungen",
+     "url": "https://energiewende-oberland.de/hp16146/Biomasse-Heizsysteme-mit-Holzhackschnitzeln.htm"
+    },
+    {
+     "text": "So funktionieren Pelletheizungen",
+     "url": "https://energiewende-oberland.de/hp16144/Biomasse-Heizkessel-fuer-Holzpellets.htm"
+    }
+   ]
+  },
+  {
+   "name": "Elektro-Direktheizung (z.B. Infrarot)",
+   "beschreibung": "mit Solaranlage",
+   "fussnote": "",
+   "erklaerung": "Eine Elektro-Direktheizung erzeugt aus Strom direkt im Raum Wärme. Die gängigsten Geräte sind Elektro-Konvektoren, Nachspeicherheizungen und Infrarot-Paneele. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten. Strom wird in Deutschland noch zu einem großen Teil in Kohle- und Gaskraftwerken erzeugt. Eine Elektroheizung, die Strom eins zu eins in Wärme umwandelt, verursacht deshalb pro Kilowattstunde Wärme mehr CO2 als eine Erdgas- oder Ölheizung. Auch die Kombination mit einer Photovoltaikanlage verbessert die Bilanz nur geringfügig, weil diese in den Wintermonaten besonders wenig Strom erzeugen kann. Mit zunehmendem Wärmebedarf der Gebäude steigen die Stromkosten deutlich an und der Vorteil der geringen Investitionskosten wird somit aufgehoben.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "gut",
+      "weniger"
+     ],
+     "erklaerung": "In Passivhäusern wird so wenig Wärmeenergie benötigt, dass der Einsatz einer Elektro-Direktheizung in Kombination mit einer thermischen Solaranlage oder Photovoltaikanlage nicht nur von den Betriebskosten, sondern auch von den CO2-Emissionen her vertretbar ist. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten, da in dieser Zeit der Strom derzeit mit hohen CO2-Emissionen erzeugt wird. Im Falle dieser Option sollte ein zertifizierter Ökostrom bezogen werden."
+    },
+    {
+     "stufen": [
+      "weniger"
+     ],
+     "erklaerung": "Je größer der Energiebedarf eines Gebäudes ist, desto mehr Strom wird für den Betrieb einer Elektro-Direktheizung benötigt und desto höher sind die CO2-Emissionen. Dadurch wird auch die Erfüllung der Anforderungen des Gebäudemodernisierungsgesetzes (GModG) an Neubauten immer schwieriger und kann nur mit großen Solarflächen erreicht werden. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten, da in dieser Zeit der Strom derzeit mit hohen CO2-Emissionen erzeugt wird. Mit zunehmendem Wärmebedarf der Gebäude steigen die Stromkosten deutlich an und der Vorteil der geringen Investitionskosten wird somit aufgehoben. Im Falle dieser Option sollte ein zertifizierter Ökostrom bezogen werden."
+    },
+    {
+     "stufen": [
+      "weniger",
+      "nicht"
+     ],
+     "erklaerung": "Je größer der Energiebedarf eines Gebäudes ist, desto mehr Strom wird für den Betrieb einer Elektro-Direktheizung benötigt und desto höher sind die CO2-Emissionen. Dadurch wird auch die Erfüllung der Anforderungen des Gebäudemodernisierungsgesetzes (GModG) an Neubauten immer schwieriger und kann nur mit großen Solarflächen erreicht werden. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten, da in dieser Zeit der Strom derzeit mit hohen CO2-Emissionen erzeugt wird. Mit zunehmendem Wärmebedarf der Gebäude steigen die Stromkosten deutlich an und der Vorteil der geringen Investitionskosten wird somit aufgehoben. Im Falle dieser Option sollte ein zertifizierter Ökostrom bezogen werden."
+    },
+    {
+     "stufen": [
+      "nicht"
+     ],
+     "erklaerung": "Je größer der Energiebedarf eines Gebäudes ist, desto mehr Strom wird für den Betrieb einer Elektro-Direktheizung benötigt und desto höher sind die CO2-Emissionen. Dadurch wird auch die Erfüllung der Anforderungen des Gebäudemodernisierungsgesetzes (GModG) an Neubauten immer schwieriger und kann nur mit großen Solarflächen erreicht werden. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten, da in dieser Zeit der Strom derzeit mit hohen CO2-Emissionen erzeugt wird. Mit zunehmendem Wärmebedarf der Gebäude steigen die Stromkosten deutlich an und der Vorteil der geringen Investitionskosten wird somit aufgehoben. Im Falle dieser Option sollte ein zertifizierter Ökostrom bezogen werden."
+    },
+    {
+     "stufen": [
+      "nicht"
+     ],
+     "erklaerung": "Je größer der Energiebedarf eines Gebäudes ist, desto mehr Strom wird für den Betrieb einer Elektro-Direktheizung benötigt und desto höher sind die CO2-Emissionen. Dadurch wird auch die Erfüllung der Anforderungen des Gebäudemodernisierungsgesetzes (GModG) an Neubauten immer schwieriger und kann nur mit großen Solarflächen erreicht werden. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten, da in dieser Zeit der Strom derzeit mit hohen CO2-Emissionen erzeugt wird. Mit zunehmendem Wärmebedarf der Gebäude steigen die Stromkosten deutlich an und der Vorteil der geringen Investitionskosten wird somit aufgehoben. Im Falle dieser Option sollte ein zertifizierter Ökostrom bezogen werden."
+    },
+    {
+     "stufen": [
+      "nicht"
+     ],
+     "erklaerung": "Je größer der Energiebedarf eines Gebäudes ist, desto mehr Strom wird für den Betrieb einer Elektro-Direktheizung benötigt und desto höher sind die CO2-Emissionen. Dadurch wird auch die Erfüllung der Anforderungen des Gebäudemodernisierungsgesetzes (GModG) an Neubauten immer schwieriger und kann nur mit großen Solarflächen erreicht werden. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten, da in dieser Zeit der Strom derzeit mit hohen CO2-Emissionen erzeugt wird. Mit zunehmendem Wärmebedarf der Gebäude steigen die Stromkosten deutlich an und der Vorteil der geringen Investitionskosten wird somit aufgehoben. Im Falle dieser Option sollte ein zertifizierter Ökostrom bezogen werden."
+    }
+   ],
+   "zusatz": [
+    "++",
+    "++",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Welche Heizung passt zu mir? Alle Heizsysteme im Überblick",
+     "url": "https://energiewende-oberland.de/hp16119/Was-sind-meine-Ersatzoptionen.htm"
+    }
+   ]
+  },
+  {
+   "name": "Brennstoffzelle",
+   "beschreibung": "",
+   "fussnote": "",
+   "erklaerung": "Für die Anwendung in herkömmlichen Heizzentralen gibt es marktfähige Produkte, die ähnlich wie kleine Blockheizkraftwerke Strom und Wärme im Verhältnis 1:2 erzeugen. Als monovalente Anlagen sind sie in der Regel zu klein, sodass die meisten Anbieter sie in einen Spitzenlastkessel integrieren. Vorlauftemperaturen bis 70°C sind möglich.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "sinnlos",
+      "weniger"
+     ],
+     "erklaerung": "Im Passivhaus ist der Einsatz einer Brennstoffzelle nur sinnvoll, wenn ein wassergeführtes Wärmeverteilsystem besteht. Sofern die Spitzenlast in der Warmwasserbereitung sichergestellt werden kann, ist der monovalente Einsatz möglich."
+    },
+    {
+     "stufen": [
+      "weniger"
+     ],
+     "erklaerung": "Brennstoffzellen-Kombigeräte können hier mit relativ kleiner Nennleistung und großem Pufferspeicher eingesetzt werden."
+    },
+    {
+     "stufen": [
+      "weniger"
+     ],
+     "erklaerung": "Brennstoffzellen-Kombigeräte können hier mit relativ kleiner Nennleistung und großem Pufferspeicher eingesetzt werden."
+    },
+    {
+     "stufen": [
+      "weniger",
+      "gut"
+     ],
+     "erklaerung": "Brennstoffzellen-Kombigeräte können mit herkömmlichen Nennleistungen eingesetzt werden."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Brennstoffzellen-Kombigeräte können mit herkömmlichen Nennleistungen eingesetzt werden."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Brennstoffzellen-Kombigeräte können mit herkömmlichen Nennleistungen eingesetzt werden."
+    }
+   ],
+   "zusatz": [
+    "-",
+    "-",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Welche Heizung passt zu mir? Alle Heizsysteme im Überblick",
+     "url": "https://energiewende-oberland.de/hp16119/Was-sind-meine-Ersatzoptionen.htm"
+    }
+   ]
+  },
+  {
+   "name": "Gas-Hybridgerät",
+   "beschreibung": "",
+   "fussnote": "",
+   "erklaerung": "Der Einsatz von Luftwärmepumpen ist bei kalten Außentemperaturen relativ unwirtschaftlich. Eine Kombination mit einem Gasbrennwertkessel kann dazu beitragen, den Einsatz von fossilen Energieträgern teilweise zu verringern und zudem PV-Strom vom eigenen Gebäudedach vor Ort zu nutzen.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Technisch nicht sinnvoll"
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Technisch nicht sinnvoll"
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Technisch nicht sinnvoll"
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Technisch nicht sinnvoll"
+    },
+    {
+     "stufen": [
+      "weniger",
+      "gut"
+     ],
+     "erklaerung": "Wer eine Öl- oder Gasheizung ersetzt, sollte zuerst eine Wärmepumpe oder eine Pelletheizung prüfen. Ein Gas-Hybridgerät verbindet einen Gas-Brennwertkessel mit einer Wärmepumpe: Die Wärmepumpe deckt einen großen Teil des Wärmebedarfs, der Gaskessel springt an kalten Tagen ein. Die Lösung bietet hohen Komfort bei wenig Platz- und Wartungsbedarf. Zu beachten ist aber: Erdgas verursacht einen hohen CO2-Ausstoß. Durch die CO2-Bepreisung, die ab 2028 in den europäischen Emissionshandel übergeht, wird Heizen mit Gas voraussichtlich deutlich teurer. Für neue Gasheizungen in Bestandsgebäuden schreibt das Gebäudemodernisierungsgesetz (GModG) zudem ab 2029 einen steigenden Anteil Biomethan oder anderer klimafreundlicher Brennstoffe vor. Wer sich für diese Lösung entscheidet, sollte zertifiziertes Biomethan beziehen."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Wer eine Öl- oder Gasheizung ersetzt, sollte zuerst eine Wärmepumpe oder eine Pelletheizung prüfen. Ein Gas-Hybridgerät verbindet einen Gas-Brennwertkessel mit einer Wärmepumpe: Die Wärmepumpe deckt einen großen Teil des Wärmebedarfs, der Gaskessel springt an kalten Tagen ein. Die Lösung bietet hohen Komfort bei wenig Platz- und Wartungsbedarf. Zu beachten ist aber: Erdgas verursacht einen hohen CO2-Ausstoß. Durch die CO2-Bepreisung, die ab 2028 in den europäischen Emissionshandel übergeht, wird Heizen mit Gas voraussichtlich deutlich teurer. Für neue Gasheizungen in Bestandsgebäuden schreibt das Gebäudemodernisierungsgesetz (GModG) zudem ab 2029 einen steigenden Anteil Biomethan oder anderer klimafreundlicher Brennstoffe vor. Wer sich für diese Lösung entscheidet, sollte zertifiziertes Biomethan beziehen."
+    }
+   ],
+   "zusatz": [
+    "-",
+    "++",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Welche Heizung passt zu mir? Alle Heizsysteme im Überblick",
+     "url": "https://energiewende-oberland.de/hp16119/Was-sind-meine-Ersatzoptionen.htm"
+    }
+   ]
+  },
+  {
+   "name": "Gas-Solarkombination",
+   "beschreibung": "",
+   "fussnote": "",
+   "erklaerung": "Solarthermische Anlagen ernten pro m² zweimal so viel Energie wie PV-Anlagen. Allerdings steht lediglich Wärme für die Warmwasserbereitung und Heizungsunterstützung zur Verfügung. Sobald hoher Warmwasserbedarf besteht, ist diese Kombination zielführend.",
+   "bewertungen": [
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Technisch nicht sinnvoll"
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Technisch nicht sinnvoll"
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Technisch nicht sinnvoll"
+    },
+    {
+     "stufen": [
+      "sinnlos"
+     ],
+     "erklaerung": "Technisch nicht sinnvoll"
+    },
+    {
+     "stufen": [
+      "weniger",
+      "gut"
+     ],
+     "erklaerung": "Wer eine Öl- oder Gasheizung ersetzt, sollte zuerst eine Wärmepumpe oder eine Pelletheizung prüfen. Eine Gas-Solarkombination verbindet einen Gas-Brennwertkessel mit einer Solarthermieanlage, die vor allem im Sommer das Warmwasser bereitet und so den Gasverbrauch etwas senkt. Die Lösung bietet hohen Komfort bei wenig Platz- und Wartungsbedarf. Zu beachten ist aber: Erdgas verursacht einen hohen CO2-Ausstoß. Durch die CO2-Bepreisung, die ab 2028 in den europäischen Emissionshandel übergeht, wird Heizen mit Gas voraussichtlich deutlich teurer. Für neue Gasheizungen in Bestandsgebäuden schreibt das Gebäudemodernisierungsgesetz (GModG) zudem ab 2029 einen steigenden Anteil Biomethan oder anderer klimafreundlicher Brennstoffe vor. Wer sich für diese Lösung entscheidet, sollte zertifiziertes Biomethan beziehen."
+    },
+    {
+     "stufen": [
+      "gut"
+     ],
+     "erklaerung": "Wer eine Öl- oder Gasheizung ersetzt, sollte zuerst eine Wärmepumpe oder eine Pelletheizung prüfen. Eine Gas-Solarkombination verbindet einen Gas-Brennwertkessel mit einer Solarthermieanlage, die vor allem im Sommer das Warmwasser bereitet und so den Gasverbrauch etwas senkt. Die Lösung bietet hohen Komfort bei wenig Platz- und Wartungsbedarf. Zu beachten ist aber: Erdgas verursacht einen hohen CO2-Ausstoß. Durch die CO2-Bepreisung, die ab 2028 in den europäischen Emissionshandel übergeht, wird Heizen mit Gas voraussichtlich deutlich teurer. Für neue Gasheizungen in Bestandsgebäuden schreibt das Gebäudemodernisierungsgesetz (GModG) zudem ab 2029 einen steigenden Anteil Biomethan oder anderer klimafreundlicher Brennstoffe vor. Wer sich für diese Lösung entscheidet, sollte zertifiziertes Biomethan beziehen."
+    }
+   ],
+   "zusatz": [
+    "++",
+    "-",
+    ""
+   ],
+   "zusatz_erklaerung": [
+    "",
+    "",
+    ""
+   ],
+   "links": [
+    {
+     "text": "Welche Heizung passt zu mir? Alle Heizsysteme im Überblick",
+     "url": "https://energiewende-oberland.de/hp16119/Was-sind-meine-Ersatzoptionen.htm"
+    }
+   ]
+  }
+ ]
+}

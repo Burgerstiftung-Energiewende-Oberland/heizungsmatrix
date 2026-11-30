@@ -1,0 +1,399 @@
+/* Heizungs-Matrix. Farben der Bewertung wie im Original; alles andere in
+   der Palette der Energiewende Oberland (EWO Logo):
+   Blau #2E62A6, Orange #F28705, Hellorange #F2B05E, Hellgrau #F2F2F2,
+   Fast-Schwarz #0D0D0D.
+   Orange taugt auf Weiss nicht fuer Schrift (Kontrast 2,5:1): nur als
+   Flaeche mit dunkler Schrift oder als Zierlinie. */
+:root {
+  --blau: #2e62a6;          /* Schrift auf Weiss 6,1:1 */
+  --blau-hell: #e7eef7;
+  --orange: #f28705;
+  --orange-hell: #f2b05e;
+  --orange-zart: #fdf1e2;
+  --text: #0d0d0d;
+  --text-leise: #4f555c;    /* auf Hellgrau 7:1 */
+  --linie: #d9dcdf;
+  --flaeche: #ffffff;
+  --grund: #f2f2f2;
+  --fokus: #2e62a6;
+  --rund: 8px;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--grund);
+}
+.breite { max-width: 1280px; margin: 0 auto; padding: 0 16px; }
+
+a { color: var(--blau); }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
+
+.unsichtbar {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.sprungmarke {
+  position: absolute; left: 8px; top: -60px; z-index: 100;
+  background: var(--blau); color: #fff; padding: 8px 14px; border-radius: var(--rund);
+}
+.sprungmarke:focus { top: 8px; }
+
+/* ------------------------------------------------------------ Kopf */
+.seitenkopf { background: var(--flaeche); border-bottom: 5px solid var(--orange); padding: 20px 0 16px; }
+.kopf-raster { display: flex; gap: 24px; align-items: center; }
+.logo { flex: none; display: block; line-height: 0; border-radius: 4px; }
+.logo img { display: block; width: 120px; height: auto; }
+.kopf-text { min-width: 0; }
+.seitenkopf h1 { margin: 0 0 6px; color: var(--blau); font-size: clamp(1.35rem, 3vw, 1.9rem); line-height: 1.25; }
+.einleitung { margin: 0; max-width: 62rem; color: var(--text-leise); }
+
+main { padding-top: 20px; padding-bottom: 32px; }
+.hinweis { background: var(--orange-zart); border-left: 4px solid var(--orange); padding: 10px 14px; border-radius: 4px; }
+
+/* -------------------------------------------------------- Ansichten */
+.ansichten { display: inline-flex; border: 1px solid var(--blau); border-radius: var(--rund); overflow: hidden; margin-bottom: 18px; }
+.ansicht-knopf {
+  font: inherit; padding: 8px 18px; border: 0; background: var(--flaeche); color: var(--blau);
+  cursor: pointer; min-height: 44px;
+}
+.ansicht-knopf + .ansicht-knopf { border-left: 1px solid var(--blau); }
+.ansicht-knopf[aria-pressed="true"] { background: var(--blau); color: #fff; font-weight: 600; }
+.ansicht-knopf:focus-visible { outline-offset: -4px; outline-color: var(--orange); }
+
+.anleitung { margin: 0 0 10px; color: var(--text-leise); }
+
+/* ---------------------------------------------------------- Marken */
+.marke {
+  display: inline-flex; min-width: 2.6em; border-radius: 4px; overflow: hidden;
+  font-weight: 700; white-space: nowrap; line-height: 1.5;
+  border: 1px solid rgba(0, 0, 0, .18);
+}
+.marke .haupt { padding: 1px 8px; }
+.marke-gross { font-size: 1.15rem; }
+.marke-gross .haupt { padding: 3px 12px; }
+
+/* Bewertung: Zeichen der besten Stufe, bei einer Spanne „teils …“ und ein
+   Farbverlauf ueber alle Stufen. */
+.segmente { display: flex; flex-direction: column; flex: 1; align-self: stretch; }
+/* Flaeche aufgehellt, als Verlauf ueber die Stufen */
+.haupt { background: var(--hell); }
+.haupt { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #000; line-height: 1.15; padding: 4px 3px; }
+.wort { font-size: .85rem; }
+.teils { font-size: .72rem; font-weight: 400; }
+.marke .haupt { flex-direction: row; gap: .4em; }
+.seg-sinnlos { color: #6b6b6b; font-weight: 400; }
+
+.legende { background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--rund); padding: 10px 14px; margin-bottom: 14px; }
+.legende-titel { font-size: .95rem; margin: 0 0 6px; }
+.legende ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.legende li { display: flex; align-items: center; gap: 6px; }
+.legende p { margin: 8px 0 0; font-size: .9rem; color: var(--text-leise); }
+
+.info-knopf {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px; margin-left: 4px; vertical-align: middle;
+  border: 1.5px solid var(--blau); border-radius: 50%; background: var(--flaeche);
+  color: var(--blau); font: italic 700 .85rem/1 Georgia, serif; cursor: pointer;
+}
+.info-knopf:hover { background: var(--blau); color: #fff; }
+
+/* ---------------------------------------------------------- Matrix */
+.matrix-rahmen {
+  overflow-x: auto; background: var(--flaeche);
+  border: 1px solid var(--linie); border-radius: var(--rund);
+}
+#matrix { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 980px; font-size: .9rem; table-layout: fixed; }
+#matrix .sp-system { width: 240px; }
+#matrix .sp-zusatz { width: 88px; }
+#matrix caption { text-align: left; padding: 10px 12px; font-weight: 600; color: var(--text-leise); font-size: .9rem; }
+#matrix th, #matrix td { border-bottom: 1px solid var(--linie); padding: 0; vertical-align: middle; }
+#matrix thead th { background: var(--flaeche); font-weight: 600; text-align: center; padding: 8px 6px; vertical-align: bottom; }
+#matrix thead .gruppe { color: var(--blau); border-bottom: 3px solid var(--orange); vertical-align: top; font-size: .95rem; }
+/* Alle Ueberschriften beginnen oben auf gleicher Hoehe; Namen bekommen
+   Platz fuer zwei Zeilen, damit auch die Plaketten auf einer Linie stehen. */
+#matrix thead tr:last-child th { vertical-align: top; }
+#matrix thead .gruppe-zusatz { border-left: 2px solid var(--linie); }
+#matrix .ecke { border-bottom: 2px solid var(--blau); }
+#matrix thead tr:last-child th { border-bottom: 2px solid var(--blau); }
+
+.haustyp-kopf span { display: block; }
+.kopf-name { font-size: .8rem; line-height: 1.25; min-height: 6.25rem; hyphens: auto; overflow-wrap: break-word; } /* bis fuenf Zeilen samt Fussnotenlink */
+.kopf-klasse { font-size: 1.1rem; line-height: 1; margin: 4px 0 3px; }
+@media screen and (max-width: 1050px) { .kopf-name { min-height: 7.5rem; } } /* schmale Spalten: bis sechs Zeilen */
+.kopf-info { margin-top: 4px; }
+.kopf-info .info-knopf { margin-left: 0; }
+.ohne-umbruch { white-space: nowrap; }
+/* Wie bei den Haustypen: Ueberschrift oben, Symbol darunter auf einer Linie */
+.zusatz-kopf .kopf-name { display: block; }
+.zusatz-kopf .symbol { display: block; width: 32px; height: 32px; margin: 10px auto 0; }
+
+/* Daemm-Symbol je Haustyp (Zeichnung in app.js) */
+.haus-symbol { display: block; width: 44px; height: 44px; flex: none; }
+.haustyp-kopf .haus-symbol { margin: 0 auto; }
+.kopf-hwb { font-weight: 400; font-size: .8rem; line-height: 1.25; color: var(--text-leise); }
+.haustyp-kopf .kopf-hwb .ohne-umbruch { display: inline; } /* Wert und Einheit umbrechen nur dazwischen */
+.kopf-zusatz { font-weight: 400; font-size: .75rem; color: var(--text-leise); margin-top: 2px; }
+.zusatz-kopf { font-size: .78rem; hyphens: auto; overflow-wrap: break-word; }
+#matrix thead th[data-spalte="6"] { border-left: 2px solid var(--linie); }
+
+/* Wenn die Matrix ganz passt, bleibt der Tabellenkopf beim Scrollen stehen.
+   Darunter scrollt der Rahmen quer, dann haftet stattdessen die erste Spalte. */
+@media screen and (min-width: 1100px) {
+  .matrix-rahmen { overflow: visible; }
+  #matrix thead { position: sticky; top: 0; z-index: 2; }
+  #matrix thead th, #matrix thead td { box-shadow: 0 1px 0 var(--linie); }
+}
+
+/* Erste Spalte haftet beim Querscrollen */
+#matrix .system, #matrix .ecke { position: sticky; left: 0; z-index: 1; background: var(--flaeche); }
+#matrix .system { text-align: left; padding: 6px 8px 6px 10px; font-weight: 400; border-right: 1px solid var(--linie); }
+.system-knopf {
+  font: inherit; text-align: left; background: none; border: 0; padding: 4px; margin: -4px;
+  color: inherit; cursor: pointer; border-radius: 4px;
+  display: flex; align-items: flex-start; gap: 8px;
+}
+.system-knopf .symbol { flex: none; width: 28px; height: 28px; margin-top: 1px; }
+.system-text { min-width: 0; }
+.eintrag-name { display: inline-flex; align-items: center; gap: 8px; }
+.eintrag-name .symbol { flex: none; width: 26px; height: 26px; }
+.system-name { display: block; font-weight: 700; color: var(--blau); text-decoration: underline; text-decoration-color: rgba(29, 75, 143, .35); text-underline-offset: 3px; }
+.system-knopf:hover .system-name { text-decoration-color: var(--blau); }
+.system-beschreibung { display: block; font-size: .82rem; color: var(--text-leise); line-height: 1.35; }
+#matrix .system sup { margin-left: 2px; }
+/* Fussnotenlinks: Klickflaeche mindestens 24 x 24 px (WCAG 2.5.8) */
+@media screen {
+  #matrix sup a { display: inline-block; min-width: 24px; min-height: 24px; line-height: 24px; text-align: center; vertical-align: top; }
+  #matrix .system sup { vertical-align: top; }
+}
+
+#matrix td.bewertung { padding: 3px 2px; }
+.feld {
+  display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px;
+  font: inherit; font-weight: 700; color: #000; letter-spacing: .02em;
+  border: 1px solid rgba(0, 0, 0, .12); border-radius: 4px; cursor: pointer;
+  padding: 0; overflow: hidden; background: #fff; text-align: center; line-height: 1.3;
+}
+.feld:hover { box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .55); }
+.feld:focus-visible { outline: 3px solid var(--fokus); outline-offset: 1px; box-shadow: inset 0 0 0 2px #fff; }
+#matrix td.zusatz { text-align: center; font-weight: 700; color: var(--blau); font-size: 1.05rem; }
+#matrix td[data-spalte="6"] { border-left: 2px solid var(--linie); }
+.zusatz-knopf {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-width: 52px; min-height: 36px; padding: 2px 8px;
+  font: inherit; font-weight: 700; color: var(--blau);
+  background: var(--flaeche); border: 1.5px solid var(--blau); border-radius: 18px; cursor: pointer;
+}
+.zusatz-knopf:hover { background: var(--blau-hell); }
+.zusatz-i {
+  display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px;
+  border-radius: 50%; background: var(--blau); color: #fff; font: italic 700 .7rem/1 Georgia, serif;
+}
+.detail-zusatz .zusatz-text { grid-column: 1 / -1; font-weight: 400; }
+.detail-zusatz .zusatz-text .erklaerung { margin: 2px 0 8px; padding-left: 10px; border-left: 3px solid var(--blau-hell); }
+
+/* Zeile und Spalte unter Maus oder Fokus */
+#matrix tbody tr:hover th, #matrix tbody tr:focus-within th,
+#matrix tbody tr:hover td.zusatz, #matrix tbody tr:focus-within td.zusatz { background: var(--orange-zart); }
+#matrix .spalte-aktiv { background-color: var(--orange-zart); }
+#matrix thead th.spalte-aktiv { box-shadow: inset 0 -4px 0 var(--orange); }
+
+/* ------------------------------------- Gesamte Matrix als Karten (Handy) */
+@media screen and (max-width: 899px) {
+  .matrix-rahmen { display: none; }
+}
+@media screen and (min-width: 900px), print {
+  .matrix-karten { display: none; }
+}
+.karten-schluessel, .karte {
+  background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--rund);
+  padding: 12px 14px; margin-bottom: 12px;
+}
+.karten-schluessel-titel { font-size: .95rem; margin: 0 0 8px; }
+.karten-schluessel ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.karten-schluessel li { display: flex; align-items: center; gap: 10px; font-size: .9rem; line-height: 1.3; }
+.karten-schluessel .haus-symbol, .karte-bewertungen .haus-symbol { width: 32px; height: 32px; }
+.karten-schluessel li > span { flex: 1; min-width: 0; }
+.karte-haustyp { flex: 1; min-width: 0; font-size: .82rem; line-height: 1.3; }
+.karten-hwb { color: var(--text-leise); white-space: nowrap; }
+.karte-titel { margin: 0 0 10px; font-size: 1rem; }
+.karte-titel .system-beschreibung { font-weight: 400; }
+.karte-bewertungen {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 6px 16px;
+}
+.karte-bewertungen li { display: flex; align-items: center; gap: 8px; }
+.karte-bewertungen .feld { min-height: 40px; font-size: .85rem; flex: 0 0 104px; }
+.karte-zusatz { margin: 10px 0 0; padding-top: 8px; border-top: 1px solid var(--linie); font-size: .85rem; display: grid; gap: 2px; }
+.karte-zusatz div { display: flex; justify-content: space-between; gap: 12px; }
+.karte-zusatz dt { color: var(--text-leise); }
+.karte-zusatz dd { margin: 0; font-weight: 600; text-align: right; white-space: nowrap; }
+
+/* ------------------------------------------------------ Nach Haustyp */
+.haustyp-wahl { border: 0; margin: 0 0 18px; padding: 0; }
+.haustyp-wahl legend { font-weight: 700; font-size: 1.1rem; margin-bottom: 10px; padding: 0; }
+.haustypen { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
+.haustyp-kachel { position: relative; }
+.haustyp-kachel > .info-knopf { position: absolute; top: 8px; right: 8px; margin: 0; }
+.haustyp-kachel .haustyp-text { padding-right: 40px; }
+.haustyp-unter { grid-column: 2; font-size: .82rem; line-height: 1.35; }
+.haustyp { position: relative; display: block; height: 100%; cursor: pointer; }
+.haustyp input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.haustyp-text {
+  display: grid; grid-template-columns: auto 1fr; column-gap: 10px; height: 100%;
+  background: var(--flaeche); border: 2px solid var(--linie); border-radius: var(--rund); padding: 10px 12px;
+}
+.haustyp-klasse {
+  grid-row: span 3; align-self: center; display: flex; flex-direction: column; align-items: center;
+  font-size: .75rem; color: var(--blau);
+}
+.haustyp-name { font-weight: 600; line-height: 1.3; overflow-wrap: break-word; min-width: 0; }
+.haustyp-text > * { min-width: 0; }
+.haustyp-details { font-size: .82rem; color: var(--text-leise); line-height: 1.35; }
+.haustyp:hover .haustyp-text { border-color: var(--blau); }
+.haustyp input:checked + .haustyp-text { border-color: var(--blau); background: var(--orange-zart); box-shadow: inset 0 0 0 1px var(--blau), inset 6px 0 0 var(--orange); }
+.haustyp input:checked + .haustyp-text .haustyp-klasse::after { content: " ✓"; font-size: .9rem; }
+.haustyp input:focus-visible + .haustyp-text { outline: 3px solid var(--fokus); outline-offset: 2px; }
+
+.leer { color: var(--text-leise); }
+.ergebnis-titel { font-size: 1.2rem; margin: 6px 0 2px; color: var(--blau); }
+.ergebnis-unter { margin: 0 0 12px; color: var(--text-leise); font-size: .92rem; }
+.stufe { margin: 0 0 16px; }
+.stufe-titel { font-size: 1rem; margin: 0 0 6px; padding-left: 10px; border-left: 4px solid var(--orange); }
+.stufe-titel .anzahl { font-weight: 400; color: var(--text-leise); }
+.systemliste { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.system-eintrag { background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--rund); }
+.system-eintrag > summary {
+  display: grid; grid-template-columns: auto 1fr auto; column-gap: 12px; align-items: center;
+  padding: 10px 12px; cursor: pointer; list-style: none;
+}
+.system-eintrag > summary::-webkit-details-marker { display: none; }
+.system-eintrag > summary::after { content: "▾"; color: var(--blau); grid-column: 3; grid-row: 1; }
+.system-eintrag[open] > summary::after { content: "▴"; }
+.system-eintrag > summary .marke { grid-row: span 3; }
+.eintrag-name { font-weight: 700; color: var(--blau); }
+.eintrag-beschreibung, .eintrag-verlauf { grid-column: 2; font-size: .85rem; color: var(--text-leise); }
+.eintrag-verlauf { font-style: italic; }
+.eintrag-inhalt { padding: 0 14px 12px; border-top: 1px solid var(--linie); }
+.gruppe-sinnlos > summary { cursor: pointer; color: var(--blau); margin-bottom: 6px; }
+
+/* ---------------------------------------------------------- Dialog */
+dialog {
+  width: min(680px, calc(100vw - 32px)); max-height: calc(100vh - 48px);
+  border: 0; border-radius: 12px; padding: 0; color: var(--text);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .3);
+}
+dialog::backdrop { background: rgba(20, 30, 50, .55); }
+.dialog-kopf {
+  position: sticky; top: 0; display: flex; gap: 12px; align-items: flex-start; justify-content: space-between;
+  background: var(--flaeche); padding: 16px 18px 10px; border-bottom: 1px solid var(--linie);
+}
+.dialog-kopf h2 { margin: 0; font-size: 1.15rem; color: var(--blau); line-height: 1.3; }
+.dialog-zu {
+  flex: none; width: 44px; height: 44px; margin: -8px -8px 0 0; border: 0; border-radius: 50%;
+  background: none; font-size: 1.8rem; line-height: 1; color: var(--text); cursor: pointer;
+}
+.dialog-zu:hover { background: var(--grund); }
+#dialog-inhalt { padding: 12px 18px 18px; }
+.detail-bewertung { display: flex; align-items: center; gap: 10px; font-weight: 600; margin: 4px 0 10px; }
+.detail-unter { color: var(--text-leise); margin-top: 0; }
+.erklaerung { margin: 8px 0; }
+.erklaerung a { font-weight: 700; } /* EWO-Linkregel: Linktext fett */
+.detail-zwischen { font-size: .95rem; margin: 14px 0 4px; }
+.detail-zusatz { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; margin: 0; }
+.detail-zusatz dt { color: var(--text-leise); }
+.detail-zusatz dd { margin: 0; font-weight: 600; }
+.detail-system { margin-top: 14px; border-top: 1px solid var(--linie); padding-top: 10px; }
+.detail-system summary { cursor: pointer; color: var(--blau); font-weight: 600; }
+
+/* --------------------------------------------------------- Links */
+.linkliste { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.linkliste li { padding-left: 18px; position: relative; }
+.linkliste li::before { content: "›"; position: absolute; left: 4px; color: var(--blau); font-weight: 700; }
+.linkliste a { display: inline-block; padding: 3px 0; }
+.mehr-dazu { margin-top: 6px; }
+.weiter {
+  margin-top: 24px; background: var(--flaeche); border: 1px solid var(--linie);
+  border-left: 5px solid var(--orange); border-radius: var(--rund); padding: 14px 18px;
+}
+.skizze { margin: 12px 0 4px; }
+.skizze svg { display: block; width: 100%; max-width: 420px; height: auto; border-radius: 4px; }
+.skizze figcaption { font-size: .82rem; color: var(--text-leise); margin-top: 4px; }
+.system-hinweis { margin: 12px 0 4px; background: var(--orange-zart); border-left: 4px solid var(--orange); padding: 8px 12px; font-size: .92rem; }
+.system-hinweis .detail-zwischen { margin-top: 0; }
+.haustyp-hinweis {
+  margin: 10px 0; background: var(--orange-zart); border-left: 4px solid var(--orange);
+  border-radius: 0; padding: 8px 12px; font-size: .92rem;
+}
+.weiter h2 { font-size: 1.1rem; color: var(--blau); margin: 0 0 8px; }
+.weiter .linkliste { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); column-gap: 24px; }
+
+/* ------------------------------------------------------ Fussnoten, Fuss */
+.fussnoten { margin-top: 24px; font-size: .9rem; color: var(--text-leise); }
+.fussnoten h2 { font-size: 1rem; color: var(--text); margin: 0 0 4px; }
+.fussnoten ol { margin: 0; padding-left: 1.4em; }
+.fussnoten li:target { background: var(--orange-zart); }
+
+.seitenfuss { background: var(--flaeche); border-top: 5px solid var(--blau); padding: 20px 0 28px; font-size: .9rem; }
+.foerderung { display: flex; gap: 14px; align-items: center; max-width: 60rem; }
+.eu-flagge { flex: none; width: 72px; height: 48px; }
+.replace-logo { flex: none; width: 165px; height: auto; }
+.foerderung p { margin: 0; }
+.rechtliches { margin: 14px 0; color: var(--text-leise); }
+.rechtliches summary { cursor: pointer; color: var(--blau); }
+.grundlage { margin: 0 0 8px; color: var(--text-leise); font-size: .9rem; max-width: 62rem; }
+.herausgeber { margin: 0; color: var(--text-leise); }
+
+/* ---------------------------------------------------------- Schmal */
+@media (max-width: 599px) {
+  .ansichten { display: flex; }
+  .ansicht-knopf { flex: 1; padding: 8px 10px; }
+  .system-eintrag > summary { grid-template-columns: auto 1fr; }
+  .system-eintrag > summary::after { display: none; }
+  .foerderung { align-items: flex-start; flex-wrap: wrap; }
+  .foerderung p { flex-basis: 100%; }
+  .kopf-raster { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .logo img { width: 96px; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .feld, .haustyp-text { transition: box-shadow .12s, border-color .12s, background-color .12s; }
+}
+
+/* ------------------------------------------------------------ Druck */
+@media print {
+  @page { size: A4 landscape; margin: 10mm; }
+  body { background: #fff; font-size: 9pt; }
+  .sprungmarke, .ansichten, .anleitung, .info-knopf, dialog, .seitenkopf .einleitung { display: none !important; }
+  #ansicht-matrix { display: block !important; }
+  #ansicht-haustyp { display: none !important; }
+  .matrix-rahmen { overflow: visible; border: 0; }
+  #matrix { min-width: 0; font-size: 7.5pt; }
+  #matrix .system { position: static; width: 22%; }
+  .feld { min-height: 0; border: 0.5px solid #999; }
+  .feld .haupt { padding: 3px 0; }
+  .haupt { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .feld, .marke { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #matrix tr { break-inside: avoid; }
+  /* Flacher Kopf: Chrome wiederholt ihn nur, wenn er nicht zu hoch ist. */
+  #matrix caption { padding: 0 0 4px; font-size: 8pt; }
+  #matrix thead th { padding: 3px 3px; }
+  #matrix thead .gruppe { font-size: 8pt; }
+  .kopf-name, .zusatz-kopf { font-size: 7pt !important; line-height: 1.2; }
+  .kopf-klasse { margin: 0; }
+  .haus-symbol { width: 26px; height: 26px; }
+  .kopf-hwb, .kopf-zusatz { font-size: 6.5pt; line-height: 1.2; }
+  .kopf-name { min-height: 0; }
+  .legende { padding: 4px 8px; margin-bottom: 6px; }
+  .legende p { margin-top: 2px; font-size: 7.5pt; }
+  .seitenkopf { padding: 0 0 6px; }
+  main { padding-top: 6px; }
+  .seitenfuss { border: 0; padding: 0; }
+}

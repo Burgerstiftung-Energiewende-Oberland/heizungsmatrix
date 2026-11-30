@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heizungs-Matrix für das Ein- und Zweifamilienhaus</title>
+<meta name="description" content="Welches Heizsystem passt zu welchem Haus? Die Heizungs-Matrix bewertet 14 Heizsysteme für sechs Haustypen vom Passivhaus bis zum unsanierten Altbau. Energiewende Oberland, EU-Projekt REPLACE.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="seite/stil.css?v=08ac2d6">
+<script>document.documentElement.classList.add('mit-js');</script>
+</head>
+<body>
+<a class="sprungmarke" href="#inhalt">Zum Inhalt springen</a>
+
+<header class="seitenkopf">
+  <div class="breite kopf-raster">
+    <a class="logo" href="https://www.energiewende-oberland.de/"><img src="seite/ewo-logo.png" width="120" height="89"
+      alt="Energiewende Oberland, Bürgerstiftung für Erneuerbare Energien und Energieeinsparung: zur Website"></a>
+    <div class="kopf-text">
+    <h1>Heizungs-Matrix für das Ein- und Zweifamilienhaus</h1>
+    <p class="einleitung">Welche Heizsysteme eignen sich für Ihr Haus? Die Matrix bewertet
+      14 Heizsysteme für sechs Haustypen, vom Passivhaus bis zum unsanierten Altbau. Zu jeder
+      Bewertung gibt es eine kurze Begründung.</p>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt" class="breite">
+  <noscript><p class="hinweis">Für die Auswahl und die Erklärungen wird JavaScript benötigt.</p></noscript>
+
+  <div class="ansichten" role="group" aria-label="Ansicht">
+    <button type="button" class="ansicht-knopf" data-ansicht="haustyp" aria-pressed="false">Nach Haustyp</button>
+    <button type="button" class="ansicht-knopf" data-ansicht="matrix" aria-pressed="false">Gesamte Matrix</button>
+  </div>
+
+  <!-- Ansicht 1: Haustyp waehlen, passende Systeme als Liste ------------- -->
+  <section id="ansicht-haustyp" aria-labelledby="titel-haustyp" hidden>
+    <h2 id="titel-haustyp" class="unsichtbar">Heizsysteme nach Haustyp</h2>
+    <fieldset class="haustyp-wahl">
+      <legend>Wie gut ist Ihr Haus gedämmt?
+        <button type="button" class="info-knopf" data-info="haustypen" aria-label="Erklärung: Heizwärmebedarf">i</button>
+      </legend>
+      <div id="haustypen" class="haustypen"></div>
+    </fieldset>
+    <div id="ergebnis" aria-live="polite"></div>
+  </section>
+
+  <!-- Ansicht 2: die ganze Matrix ---------------------------------------- -->
+  <section id="ansicht-matrix" aria-labelledby="titel-matrix" hidden>
+    <h2 id="titel-matrix" class="unsichtbar">Gesamte Matrix</h2>
+    <p class="anleitung">Felder anklicken oder mit der Tab-Taste ansteuern und Eingabe drücken, um die
+      Begründung zu lesen.</p>
+    <div id="legende-matrix"></div>
+    <div class="matrix-rahmen" tabindex="0" role="region" aria-labelledby="matrix-titel">
+      <table id="matrix">
+        <caption id="matrix-titel">Bewertung der Heizsysteme nach Haustyp, dazu Empfehlungen zur
+          Warmwasserbereitung und zur Kopplung mit Wind- und Sonnenstrom</caption>
+      </table>
+    </div>
+    <!-- Auf schmalen Bildschirmen statt der Tabelle: eine Karte je System -->
+    <div id="matrix-karten" class="matrix-karten"></div>
+  </section>
+
+  <section id="weiter" class="weiter" aria-labelledby="titel-weiter" hidden>
+    <h2 id="titel-weiter">Wie geht es weiter?</h2>
+    <div id="weiter-links"></div>
+  </section>
+
+  <section class="fussnoten" aria-labelledby="titel-fussnoten">
+    <h2 id="titel-fussnoten">Anmerkungen</h2>
+    <ol id="fussnoten"></ol>
+  </section>
+</main>
+
+<dialog id="dialog" aria-labelledby="dialog-titel">
+  <div class="dialog-kopf">
+    <h2 id="dialog-titel"></h2>
+    <button type="button" class="dialog-zu" aria-label="Schließen">×</button>
+  </div>
+  <div id="dialog-inhalt"></div>
+</dialog>
+
+<footer class="seitenfuss">
+  <div class="breite">
+    <div class="foerderung">
+      <img class="replace-logo" src="seite/replace-logo.png" width="165" height="48" alt="Logo des EU-Projekts REPLACE">
+      <svg class="eu-flagge" viewBox="0 0 810 540" role="img" aria-label="Flagge der Europäischen Union">
+        <rect width="810" height="540" fill="#003399"/>
+        <g fill="#FFCC00" id="sterne"></g>
+      </svg>
+      <p>Dieses Projekt wird aus dem Forschungs- und Innovationsprogramm Horizont 2020 der Europäischen
+        Union im Rahmen der Finanzhilfevereinbarung Nr. 847087 gefördert. Entstanden im EU-Projekt
+        <b>REPLACE</b>.</p>
+    </div>
+    <details class="rechtliches">
+      <summary>Grundlage und Haftungsausschluss</summary>
+      <p>Weder die Europäische Kommission noch eine im Namen der Kommission handelnde Person ist für die
+        Verwendung der folgenden Informationen verantwortlich. Die in dieser Veröffentlichung geäußerten
+        Ansichten liegen in der alleinigen Verantwortung des Autors und spiegeln nicht unbedingt die
+        Ansichten der Europäischen Kommission wider. Vervielfältigung und Übersetzung für
+        nichtkommerzielle Zwecke sind gestattet, sofern die Quelle angegeben ist.</p>
+      <p>Die Organisation Energiewende Oberland hat nach bestem Wissen und Gewissen diese Heizungs-Matrix
+        zur Auswahl des am besten geeigneten Heizsystems auf Basis der ursprünglichen Heizungs-Matrix der
+        österreichischen Klimaschutzinitiative klimaaktiv des Bundesministeriums für Klimaschutz, Umwelt,
+        Energie, Mobilität, Innovation und Technologie (BMK) erstellt. Diese Matrix wurde im Hinblick auf
+        die regionalen strukturellen, wirtschaftlichen und umweltrelevanten Gegebenheiten angepasst, so
+        dass z. B. unterschiedliche klimatische Bedingungen, Gebäudestandards, Anteile von Kohle, Öl und
+        Gas im nationalen Strommix für den Betrieb von Wärmepumpen etc. bei den empfohlenen
+        Heiztechnologien adäquat berücksichtigt werden.</p>
+      <p>Die vorliegende Matrix wurde mit größter Sorgfalt von Energiewende Oberland in Abstimmung mit den
+        relevanten regionalen Akteuren erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der
+        Inhalte können die beteiligten Autoren jedoch keine Gewähr übernehmen. Darüber hinaus ist die
+        Haftung für alle verantwortlichen Autoren für sämtliche Schäden, insbesondere für direkte oder
+        indirekte sowie materielle oder immaterielle Schäden, die durch die Nutzung oder Nichtnutzung der
+        dargebotenen Informationen verursacht wurden, ausgeschlossen. Dies gilt sinngemäß auch für die
+        Europäische Kommission, die die Erstellung dieser Matrix finanziert hat, und die österreichische
+        Regierung (insbesondere BMK), die die ursprüngliche Version entwickelt und bereitgestellt hat.</p>
+    </details>
+    <p class="grundlage">Diese Fassung beruht auf der Heizungs-Matrix, die
+      <strong><a href="https://enova.eu/" target="_blank" rel="noopener">enova<span class="unsichtbar"> (öffnet in neuem Fenster)</span></a></strong>
+      im EU-Projekt REPLACE entwickelt hat
+      (<strong><a href="https://www.enova.ba/matrixweb-Ger-v2/index.html" target="_blank" rel="noopener">ursprüngliche Fassung<span class="unsichtbar"> (öffnet in neuem Fenster)</span></a></strong>).
+      Inhaltliche Grundlage ist die Heizungs-Matrix der österreichischen Klimaschutzinitiative klimaaktiv.</p>
+    <p class="herausgeber">Bürgerstiftung Energiewende Oberland · Am Alten Kraftwerk 4 · 82377 Penzberg ·
+      <a href="https://www.energiewende-oberland.de/">energiewende-oberland.de</a></p>
+  </div>
+</footer>
+
+<script src="seite/app.js?v=08ac2d6"></script>
+</body>
+</html>
