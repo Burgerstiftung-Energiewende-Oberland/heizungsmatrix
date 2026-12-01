@@ -651,7 +651,8 @@ function dialogOeffnen(titel, inhalt, ausloeser) {
   $('dialog-inhalt').replaceChildren(...inhalt);
   dialogAusloeser = ausloeser;
   d.showModal();
-  d.querySelector('.dialog-zu').focus();
+  dialogInSicht();
+  d.querySelector('.dialog-zu').focus({ preventScroll: true });
 }
 
 function dialogEinrichten() {
@@ -746,9 +747,61 @@ function adresseLesen() {
 
 function adresseSchreiben() {
   const p = new URLSearchParams();
+  if (EINGEBETTET) p.set('eingebettet', '1');
   p.set('ansicht', zustand.ansicht);
   if (zustand.ansicht === 'haustyp' && zustand.haustyp !== null) p.set('haustyp', zustand.haustyp);
   history.replaceState(null, '', `${location.pathname}?${p}`);
+}
+
+// ------------------------------------------------------------------ Einbettung
+// Im iframe einer anderen Seite (?eingebettet=1) meldet die Matrix ihre Hoehe an
+// die Elternseite, damit der Rahmen mitwaechst. Die Elternseite meldet zurueck,
+// welcher Teil des Rahmens gerade sichtbar ist; dort erscheinen die Dialoge.
+// Das passende Skript fuer die Elternseite steht in oeffentlich/einbinden.html.
+const EINGEBETTET = document.documentElement.classList.contains('eingebettet') && window.parent !== window;
+let sicht = null; // { oben, hoehe } in Pixeln innerhalb des Rahmens
+
+function anElternseite(nachricht) {
+  window.parent.postMessage({ quelle: 'heizungsmatrix', ...nachricht }, '*');
+}
+
+function dialogInSicht() {
+  const d = $('dialog');
+  if (!EINGEBETTET || !sicht || !d.open) return;
+  const rand = 16;
+  const hoehe = Math.max(200, sicht.hoehe - 2 * rand);
+  d.style.maxHeight = `${hoehe}px`;
+  d.style.margin = `${Math.max(rand, sicht.oben + rand)}px auto auto`;
+}
+
+function einbettungEinrichten() {
+  if (!EINGEBETTET) return;
+  let zuletzt = 0;
+  const melden = () => {
+    // Hoehe des Inhalts, nicht des Fensters (scrollHeight waere nie kleiner als der Rahmen)
+    const hoehe = Math.ceil(document.body.getBoundingClientRect().height);
+    if (hoehe !== zuletzt) { zuletzt = hoehe; anElternseite({ typ: 'hoehe', hoehe }); }
+  };
+  new ResizeObserver(melden).observe(document.body);
+  melden();
+  addEventListener('message', e => {
+    if (e.source !== window.parent || !e.data || e.data.quelle !== 'heizungsmatrix-eltern') return;
+    if (e.data.typ === 'sicht') {
+      sicht = { oben: Number(e.data.oben) || 0, hoehe: Number(e.data.hoehe) || innerHeight };
+      dialogInSicht();
+    }
+  });
+  // Sprunglinks (Anmerkungen, „Zum Inhalt“): die Elternseite scrollt, der Rahmen selbst nicht
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    const ziel = a && document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    if (!ziel) return;
+    e.preventDefault();
+    anElternseite({ typ: 'springen', y: Math.round(ziel.getBoundingClientRect().top + scrollY) });
+    ziel.setAttribute('tabindex', '-1');
+    ziel.focus({ preventScroll: true });
+  });
+  anElternseite({ typ: 'bereit' });
 }
 
 // ------------------------------------------------------------------ Start
@@ -800,6 +853,7 @@ async function starten() {
   weiterBauen();
   fussnotenBauen();
   dialogEinrichten();
+  einbettungEinrichten();
   ansichtSetzen(adresseLesen());
   ergebnisZeichnen();
   for (const k of document.querySelectorAll('.ansicht-knopf')) {

@@ -307,6 +307,14 @@ main { padding-top: 20px; padding-bottom: 32px; }
 .eintrag-inhalt { padding: 0 14px 12px; border-top: 1px solid var(--linie); }
 .gruppe-sinnlos > summary { cursor: pointer; color: var(--blau); margin-bottom: 6px; }
 
+/* ---------------------------------------------------------- Eingebettet (?eingebettet=1) */
+/* Im iframe steht die Matrix auf einer EWO-Seite: Logo, Titel und Herausgeber
+   kommen von dort. Die Ueberschrift bleibt fuer Screenreader erhalten. */
+.eingebettet .seitenkopf { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; padding: 0; border: 0; }
+.eingebettet .herausgeber { display: none; }
+.eingebettet main { padding-top: 4px; }
+.eingebettet body { background: transparent; }
+
 /* ---------------------------------------------------------- Dialog */
 dialog {
   width: min(680px, calc(100vw - 32px)); max-height: calc(100vh - 48px);
