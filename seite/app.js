@@ -208,7 +208,7 @@ function mehrDazu(links) {
 const FUGEN = ['energie', 'haus', 'erzeugung', 'pumpe', 'voltaik', 'thermie', 'bereitung'];
 const FUGE = new RegExp(String.raw`(?<=\p{L}{3})(?=(${FUGEN.join('|')}))`, 'giu');
 function trennbar(text) {
-  return esc(text).replace(/\p{L}{11,}/gu, w => w.replace(FUGE, '&shy;'));
+  return esc(text).replace(/\p{L}{10,}/gu, w => w.replace(FUGE, '&shy;'));
 }
 
 function haustypName(h) {
@@ -430,7 +430,8 @@ function ergebnisZeichnen() {
       <details class="system-eintrag">
         <summary>
           ${bewertungMarke(b.stufen)}
-          <span class="eintrag-name">${SYSTEM_SYMBOLE[s.name] || ''}<span>${esc(s.name)}</span></span>
+          <span class="eintrag-symbol">${SYSTEM_SYMBOLE[s.name] || ''}</span>
+          <span class="eintrag-name"><span>${esc(s.name)}</span></span>
           ${s.beschreibung ? `<span class="eintrag-beschreibung">${esc(s.beschreibung)}</span>` : ''}
           ${b.stufen.length > 1 ? `<span class="eintrag-verlauf">${esc(bewertungText(b.stufen))}</span>` : ''}
         </summary>
