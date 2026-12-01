@@ -135,11 +135,11 @@ main { padding-top: 20px; padding-bottom: 32px; }
 .ohne-umbruch { white-space: nowrap; }
 /* Wie bei den Haustypen: Ueberschrift oben, Symbol darunter auf einer Linie */
 .zusatz-kopf .kopf-name { display: block; }
-.zusatz-kopf .symbol { display: block; width: 32px; height: 32px; margin: 5px auto 0; }
+.zusatz-kopf .symbol { display: block; width: 32px; height: 32px; margin: 10px auto 0; }
 
 /* Daemm-Symbol je Haustyp (Zeichnung in app.js) */
 .haus-symbol { display: block; width: 44px; height: 44px; flex: none; }
-.haustyp-kopf .haus-symbol { margin: 0 auto; width: 34px; height: 34px; }
+.haustyp-kopf .haus-symbol { margin: 0 auto; width: 44px; height: 44px; }
 .kopf-hwb { font-weight: 400; font-size: .8rem; line-height: 1.25; color: var(--text-leise); }
 .haustyp-kopf .kopf-hwb .ohne-umbruch { display: inline; } /* Wert und Einheit umbrechen nur dazwischen */
 .kopf-zusatz { font-weight: 400; font-size: .75rem; color: var(--text-leise); margin-top: 2px; }
