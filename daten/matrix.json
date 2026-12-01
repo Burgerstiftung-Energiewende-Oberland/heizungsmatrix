@@ -47,7 +47,7 @@
    "hwb": "> 100",
    "fussnote": "",
    "zusatz": "z. B. nur neue Fenster oder nur Dach gedämmt",
-   "hinweis": "Tipp: Bei einem un- oder teilsanierten Haus lohnt es sich, zuerst die Gebäudehülle zu verbessern und dann die Heizung zu tauschen. Die neue Heizung kann dann kleiner ausfallen und arbeitet effizienter; oft kommt dann auch eine Wärmepumpe in Frage. Der <a href=\"https://energiewende-oberland.de/hp20787/Sanierungs-Checks.htm\">Sanierungs-Check der Energiewende Oberland</a> zeigt, welche Maßnahmen sich für Ihr Haus lohnen.",
+   "hinweis": "Tipp: Bei einem un- oder teilsanierten Haus muss nicht erst alles saniert werden. Oft reichen gezielte Maßnahmen wie neue Fenster, eine Dachdämmung oder größere Heizkörper in einzelnen Räumen, damit eine Wärmepumpe effizient arbeitet und die neue Heizung kleiner ausfallen kann. Der <a href=\"https://energiewende-oberland.de/hp20787/Sanierungs-Checks.htm\">Sanierungs-Check der Energiewende Oberland</a> zeigt, welche Maßnahmen sich für Ihr Haus lohnen.",
    "tooltip": "Der Großteil der Bestandsgebäude. Bei Häusern vor 1977 ohne Sanierung liegt der Bedarf oft bei 150 bis 250 kWh/(m²·a). Hier lohnt es sich meist, vor oder zusammen mit dem Heizungstausch über Dämmmaßnahmen nachzudenken."
   }
  ],
@@ -286,16 +286,15 @@
     {
      "stufen": [
       "gut",
-      "weniger",
-      "nicht"
+      "weniger"
      ],
-     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Zu Häusern mit erhöhtem Wärmebedarf passen Erdreich-Wärmepumpen nur bedingt, wenn diese Vorlauftemperaturen über 55 °C brauchen. Dann arbeitet die Wärmepumpe weniger effizient, was sich am Jahresende in höheren Stromkosten zeigt. Reichen dagegen niedrige Vorlauftemperaturen, etwa mit Flächenheizung oder größeren Heizkörpern, ist sie gut geeignet. Im Bestand kommen meist Erdsonden in Frage, denn für Flächenkollektoren ist der Tiefbau hier in der Regel zu aufwendig."
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. In solide gedämmten oder gut sanierten Häusern reichen meist Vorlauftemperaturen bis etwa 55 °C; dann ist eine Erdreich-Wärmepumpe gut geeignet. Brauchen einzelne Räume mehr, helfen größere Heizkörper oder ein hydraulischer Abgleich. Im Bestand kommen meist Erdsonden in Frage, denn für Flächenkollektoren ist der Tiefbau hier in der Regel zu aufwendig."
     },
     {
      "stufen": [
-      "nicht"
+      "weniger"
      ],
-     "erklaerung": "Für unsanierte Altbauten werden Erdreich-Wärmepumpen von der Energiewende Oberland nicht empfohlen. Solche Häuser brauchen oft Vorlauftemperaturen über 55 °C, um die Räume ausreichend zu erwärmen. Dann arbeitet die Wärmepumpe nicht mehr effizient, was sich am Jahresende in deutlich höheren Stromkosten zeigt. Werden zuerst Dach, Fenster oder Fassade saniert oder einzelne Heizkörper vergrößert, sinkt die nötige Vorlauftemperatur, und eine Wärmepumpe kann wieder eine gute Wahl sein."
+     "erklaerung": "Auch in un- oder teilsanierten Altbauten kann eine Wärmepumpe effizient arbeiten. In einem Feldtest des Fraunhofer ISE mit überwiegend unsanierten Häusern erreichten Luft-Wärmepumpen im Mittel eine Jahresarbeitszahl von 3,4; das Baualter spielte dabei keine Rolle. Erdreich-Wärmepumpen arbeiten wegen der gleichmäßigen Bodentemperatur meist noch etwas effizienter. Als Faustregel nennt die Verbraucherzentrale: Die Vorlauftemperatur sollte möglichst ganzjährig unter 55 °C liegen. Ob das gelingt, lässt sich vorab prüfen, etwa indem die Vorlauftemperatur im Winter testweise begrenzt wird. Reicht sie nicht, helfen oft schon größere Heizkörper in einzelnen Räumen, ein hydraulischer Abgleich, neue Fenster oder eine Dachdämmung. Lassen Sie das vor dem Einbau von einer Energieberatung oder einem Fachbetrieb prüfen. Im Bestand kommen meist Erdsonden in Frage, Flächenkollektoren sind hier selten machbar."
     }
    ],
    "zusatz": [
@@ -359,16 +358,15 @@
     {
      "stufen": [
       "gut",
-      "weniger",
-      "nicht"
+      "weniger"
      ],
-     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Zu Häusern mit erhöhtem Wärmebedarf passen Grundwasser-Wärmepumpen nur bedingt, wenn diese Vorlauftemperaturen über 55 °C brauchen. Dann arbeitet die Wärmepumpe weniger effizient, was sich am Jahresende in höheren Stromkosten zeigt. Reichen dagegen niedrige Vorlauftemperaturen, etwa mit Flächenheizung oder größeren Heizkörpern, ist sie gut geeignet."
+     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. In solide gedämmten oder gut sanierten Häusern reichen meist Vorlauftemperaturen bis etwa 55 °C; dann ist eine Grundwasser-Wärmepumpe gut geeignet. Brauchen einzelne Räume mehr, helfen größere Heizkörper oder ein hydraulischer Abgleich."
     },
     {
      "stufen": [
-      "nicht"
+      "weniger"
      ],
-     "erklaerung": "Für unsanierte Altbauten sind Grundwasser-Wärmepumpen nicht zu empfehlen. Solche Häuser brauchen oft Vorlauftemperaturen über 55 °C, um die Räume ausreichend zu erwärmen. Dann arbeitet die Wärmepumpe nicht mehr effizient, was sich am Jahresende in deutlich höheren Stromkosten zeigt. Werden zuerst Dach, Fenster oder Fassade saniert oder einzelne Heizkörper vergrößert, sinkt die nötige Vorlauftemperatur, und eine Wärmepumpe kann wieder eine gute Wahl sein."
+     "erklaerung": "Auch in un- oder teilsanierten Altbauten kann eine Wärmepumpe effizient arbeiten. In einem Feldtest des Fraunhofer ISE mit überwiegend unsanierten Häusern erreichten Luft-Wärmepumpen im Mittel eine Jahresarbeitszahl von 3,4; das Baualter spielte dabei keine Rolle. Grundwasser-Wärmepumpen arbeiten wegen der gleichmäßigen Wassertemperatur meist noch etwas effizienter. Als Faustregel nennt die Verbraucherzentrale: Die Vorlauftemperatur sollte möglichst ganzjährig unter 55 °C liegen. Ob das gelingt, lässt sich vorab prüfen, etwa indem die Vorlauftemperatur im Winter testweise begrenzt wird. Reicht sie nicht, helfen oft schon größere Heizkörper in einzelnen Räumen, ein hydraulischer Abgleich, neue Fenster oder eine Dachdämmung. Lassen Sie das vor dem Einbau von einer Energieberatung oder einem Fachbetrieb prüfen."
     }
    ],
    "zusatz": [
@@ -400,7 +398,7 @@
    "name": "Außenluft-Wärmepumpe",
    "beschreibung": "Wasser-Wärmeverteilung mit Vorlauf bis ca. 55 °C",
    "fussnote": "",
-   "erklaerung": "Außenluft-Wärmepumpen entziehen der Umgebungsluft die Wärme. Daher können diese Systeme sehr einfach installiert werden. Zu beachten sind jedoch die <a href=\"https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/heizen-bauen/waermepumpe#gewusst-wie\">Schallemissionen</a> zu den Nachbarn. Die Effizienz einer Außenluft-Wärmepumpe fällt mit sinkenden Außentemperaturen. Daher benötigen diese Systeme oft eine zusätzliche Heizung für kalte Tage. Der Fachausdruck dafür lautet „Bivalentes Heizsystem“. Aus Effizienz- und (Strom-)Kostengründen empfiehlt sich dringend, dass Außenluft-Wärmepumpen ausschließlich in Kombination mit Niedertemperatur-Wärmeabgabesystemen wie Fußboden-, Wand- oder Deckenheizungen bzw. Niedertemperatur-Radiatoren zum Einsatz kommen.",
+   "erklaerung": "Außenluft-Wärmepumpen entziehen der Umgebungsluft die Wärme. Daher können diese Systeme sehr einfach installiert werden. Zu beachten sind jedoch die <a href=\"https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/heizen-bauen/waermepumpe#gewusst-wie\">Schallemissionen</a> zu den Nachbarn. Die Effizienz einer Außenluft-Wärmepumpe fällt mit sinkenden Außentemperaturen. Daher benötigen diese Systeme oft eine zusätzliche Heizung für kalte Tage. Der Fachausdruck dafür lautet „Bivalentes Heizsystem“. Am effizientesten arbeiten Außenluft-Wärmepumpen mit Fußboden-, Wand- oder Deckenheizungen bzw. ausreichend großen Heizkörpern und Vorlauftemperaturen bis etwa 55 °C.",
    "bewertungen": [
     {
      "stufen": [
@@ -424,22 +422,22 @@
     {
      "stufen": [
       "gut",
-      "weniger",
-      "nicht"
+      "weniger"
      ],
-     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist, am besten mit Flächenheizungen oder groß ausgelegten Heizkörpern. Zu Niedrigenergiehäusern passen sie gut. Fordert das Wärmeabgabesystem jedoch Vorlauftemperaturen über 55 °C, arbeiten Außenluft-Wärmepumpen nicht mehr effizient, was sich am Jahresende in höheren Stromkosten zeigt. Je leistungsstärker die Anlage sein muss, desto wichtiger ist außerdem eine sorgfältige Planung, damit die Geräusche die Nachbarn nicht stören."
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig und passen gut zu Niedrigenergiehäusern. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist, am besten mit Flächenheizungen oder groß ausgelegten Heizkörpern. Braucht das Haus Vorlauftemperaturen über 55 °C, sinkt die Effizienz, was sich in höheren Stromkosten zeigt. Eine sorgfältige Planung des Aufstellorts sorgt dafür, dass die Geräusche die Nachbarn nicht stören."
     },
     {
      "stufen": [
-      "nicht"
+      "gut",
+      "weniger"
      ],
-     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. Für Altbauten werden sie von der Energiewende Oberland nicht empfohlen, wenn das Wärmeabgabesystem Vorlauftemperaturen über 55 °C braucht, was bei Altbauten oft der Fall ist. Dann arbeiten sie nicht mehr effizient, was sich am Jahresende in hohen Stromkosten zeigt, und je leistungsstärker die Anlage sein muss, desto kritischer werden die Geräusche für die Nachbarn. Werden zuerst Dach, Fenster oder Fassade saniert oder einzelne Heizkörper vergrößert, sinkt die nötige Vorlauftemperatur, und eine Wärmepumpe kann wieder eine gute Wahl sein."
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. In solide gedämmten oder gut sanierten Häusern arbeiten sie meist effizient, wenn Vorlauftemperaturen bis etwa 55 °C reichen. In einem Feldtest des Fraunhofer ISE mit überwiegend unsanierten Häusern erreichten Luft-Wärmepumpen im Mittel eine Jahresarbeitszahl von 3,4; das Baualter spielte dabei keine Rolle. Je niedriger die Vorlauftemperatur, desto besser; größere Heizkörper oder ein hydraulischer Abgleich helfen. Eine sorgfältige Planung des Aufstellorts sorgt dafür, dass die Geräusche die Nachbarn nicht stören."
     },
     {
      "stufen": [
-      "nicht"
+      "weniger"
      ],
-     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur ist. Für Altbauten werden sie von der Energiewende Oberland nicht empfohlen, wenn das Wärmeabgabesystem Vorlauftemperaturen über 55 °C braucht, was bei Altbauten oft der Fall ist. Dann arbeiten sie nicht mehr effizient, was sich am Jahresende in hohen Stromkosten zeigt, und je leistungsstärker die Anlage sein muss, desto kritischer werden die Geräusche für die Nachbarn. Werden zuerst Dach, Fenster oder Fassade saniert oder einzelne Heizkörper vergrößert, sinkt die nötige Vorlauftemperatur, und eine Wärmepumpe kann wieder eine gute Wahl sein."
+     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig und können auch in un- oder teilsanierten Altbauten effizient arbeiten. In einem Feldtest des Fraunhofer ISE mit überwiegend unsanierten Häusern erreichten Luft-Wärmepumpen im Mittel eine Jahresarbeitszahl von 3,4; das Baualter spielte dabei keine Rolle. Als Faustregel nennt die Verbraucherzentrale: Die Vorlauftemperatur sollte möglichst ganzjährig unter 55 °C liegen. Ob das gelingt, lässt sich vorab prüfen, etwa indem die Vorlauftemperatur im Winter testweise begrenzt wird. Reicht sie nicht, helfen oft schon größere Heizkörper in einzelnen Räumen, ein hydraulischer Abgleich, neue Fenster oder eine Dachdämmung. Lassen Sie das vor dem Einbau von einer Energieberatung oder einem Fachbetrieb prüfen. Je mehr Leistung die Anlage braucht, desto wichtiger ist ein gut geplanter Aufstellort, damit die Geräusche die Nachbarn nicht stören."
     }
    ],
    "zusatz": [
@@ -1014,7 +1012,8 @@
     },
     {
      "stufen": [
-      "gut"
+      "gut",
+      "weniger"
      ],
      "erklaerung": "Wer eine Öl- oder Gasheizung ersetzt, sollte zuerst eine Wärmepumpe oder eine Pelletheizung prüfen. Eine Gas-Solarkombination verbindet einen Gas-Brennwertkessel mit einer Solarthermieanlage, die vor allem im Sommer das Warmwasser bereitet und so den Gasverbrauch etwas senkt. Die Lösung bietet hohen Komfort bei wenig Platz- und Wartungsbedarf. Zu beachten ist aber: Erdgas verursacht einen hohen CO2-Ausstoß. Durch die CO2-Bepreisung, die ab 2028 in den europäischen Emissionshandel übergeht, wird Heizen mit Gas voraussichtlich deutlich teurer. Für neue Gasheizungen in Bestandsgebäuden schreibt das Gebäudemodernisierungsgesetz (GModG) zudem ab 2029 einen steigenden Anteil Biomethan oder anderer klimafreundlicher Brennstoffe vor. Wer sich für diese Lösung entscheidet, sollte zertifiziertes Biomethan beziehen."
     }
