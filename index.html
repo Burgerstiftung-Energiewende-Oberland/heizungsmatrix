@@ -9,7 +9,7 @@
 <link rel="icon" href="seite/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="seite/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="seite/apple-touch-icon.png">
-<link rel="stylesheet" href="seite/stil.css?v=a780731">
+<link rel="stylesheet" href="seite/stil.css?v=bceb7c7">
 <script>document.documentElement.classList.add('mit-js');
   // ?eingebettet=1: Fassung fuer den iframe auf anderen Seiten (ohne eigenen Seitenkopf)
   if (new URLSearchParams(location.search).get('eingebettet') === '1') document.documentElement.classList.add('eingebettet');</script>
@@ -33,9 +33,13 @@
 <main id="inhalt" class="breite">
   <noscript><p class="hinweis">Für die Auswahl und die Erklärungen wird JavaScript benötigt.</p></noscript>
 
+  <div class="ansichten-zeile">
   <div class="ansichten" role="group" aria-label="Ansicht">
     <button type="button" class="ansicht-knopf" data-ansicht="haustyp" aria-pressed="false">Nach Haustyp</button>
     <button type="button" class="ansicht-knopf" data-ansicht="matrix" aria-pressed="false">Gesamte Matrix</button>
+  </div>
+  <!-- nur in der eingebetteten Fassung sichtbar; Adresse setzt app.js -->
+  <a id="neues-fenster" class="neues-fenster" href="./" target="_blank" rel="noopener">In neuem Fenster öffnen<span class="unsichtbar"> (öffnet in neuem Fenster)</span></a>
   </div>
 
   <!-- Ansicht 1: Haustyp waehlen, passende Systeme als Liste ------------- -->
@@ -131,6 +135,6 @@
   </div>
 </footer>
 
-<script src="seite/app.js?v=a780731"></script>
+<script src="seite/app.js?v=bceb7c7"></script>
 </body>
 </html>

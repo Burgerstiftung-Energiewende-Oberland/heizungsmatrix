@@ -745,12 +745,21 @@ function adresseLesen() {
   return a === 'matrix' || a === 'haustyp' ? a : (SCHMAL.matches || zustand.haustyp !== null ? 'haustyp' : 'matrix');
 }
 
+// „In neuem Fenster oeffnen“ (nur eingebettet sichtbar) zeigt dieselbe Ansicht als volle Seite
+function neuesFensterSetzen() {
+  const p = new URLSearchParams();
+  p.set('ansicht', zustand.ansicht);
+  if (zustand.ansicht === 'haustyp' && zustand.haustyp !== null) p.set('haustyp', zustand.haustyp);
+  $('neues-fenster').href = `${location.pathname}?${p}`;
+}
+
 function adresseSchreiben() {
   const p = new URLSearchParams();
   if (EINGEBETTET) p.set('eingebettet', '1');
   p.set('ansicht', zustand.ansicht);
   if (zustand.ansicht === 'haustyp' && zustand.haustyp !== null) p.set('haustyp', zustand.haustyp);
   history.replaceState(null, '', `${location.pathname}?${p}`);
+  neuesFensterSetzen();
 }
 
 // ------------------------------------------------------------------ Einbettung
@@ -767,8 +776,20 @@ function anElternseite(nachricht) {
 
 function dialogInSicht() {
   const d = $('dialog');
-  if (!EINGEBETTET || !sicht || !d.open) return;
+  if (!EINGEBETTET || !d.open) return;
   const rand = 16;
+  if (!sicht) {
+    // Statische Einbindung ohne einbinden.js: Die Elternseite meldet nicht, was
+    // sichtbar ist. Sichtbar ist aber das angeklickte Feld, also dort oeffnen.
+    if (!dialogAusloeser) return;
+    // Dialogkopf mit Schliessen-Knopf auf Hoehe des Feldes, damit er sicher im Bild ist
+    const hoehe = 560;
+    d.style.maxHeight = `${hoehe}px`;
+    const feldOben = dialogAusloeser.getBoundingClientRect().top;
+    const oben = Math.min(feldOben - 8, innerHeight - Math.min(d.offsetHeight, hoehe) - rand);
+    d.style.margin = `${Math.max(rand, oben)}px auto auto`;
+    return;
+  }
   const hoehe = Math.max(200, sicht.hoehe - 2 * rand);
   d.style.maxHeight = `${hoehe}px`;
   d.style.margin = `${Math.max(rand, sicht.oben + rand)}px auto auto`;
@@ -855,6 +876,7 @@ async function starten() {
   dialogEinrichten();
   einbettungEinrichten();
   ansichtSetzen(adresseLesen());
+  neuesFensterSetzen();
   ergebnisZeichnen();
   for (const k of document.querySelectorAll('.ansicht-knopf')) {
     k.addEventListener('click', () => { ansichtSetzen(k.dataset.ansicht); adresseSchreiben(); });

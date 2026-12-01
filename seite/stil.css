@@ -316,6 +316,16 @@ main { padding-top: 20px; padding-bottom: 32px; }
 /* Weiss und ohne Seitenrand, damit die Matrix buendig in der Spalte der EWO-Seite steht */
 .eingebettet body, .eingebettet .seitenfuss { background: #fff; }
 .eingebettet .breite { padding-left: 0; padding-right: 0; }
+/* Knopf „In neuem Fenster oeffnen“ rechts neben der Ansichtswahl */
+.ansichten-zeile { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0 16px; }
+.neues-fenster { display: none; }
+.eingebettet .neues-fenster {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; margin-bottom: 18px;
+  border: 1px solid var(--blau); border-radius: var(--rund); color: var(--blau); font-weight: 700; text-decoration: none;
+}
+.eingebettet .neues-fenster::after { content: "↗"; font-weight: 400; }
+.eingebettet .neues-fenster:hover { background: var(--blau-hell); }
+.eingebettet .neues-fenster:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; }
 
 /* ---------------------------------------------------------- Dialog */
 dialog {
