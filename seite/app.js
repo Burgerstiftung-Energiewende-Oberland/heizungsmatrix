@@ -16,8 +16,8 @@ const REIHENFOLGE = ['sehr', 'gut', 'weniger', 'nicht', 'sinnlos'];
 
 // Zusatzspalten (Warmwasser, Smart Grid) verwenden + / ++ / -.
 const ZUSATZ = {
-  '++': { text: 'Sehr empfohlen', zeichen: '++', wort: 'sehr empfohlen' },
-  '+':  { text: 'Empfohlen',      zeichen: '+',  wort: 'empfohlen' },
+  '++': { text: 'Sehr empfohlen', zeichen: '✓✓', wort: 'sehr empfohlen' },
+  '+':  { text: 'Empfohlen',      zeichen: '✓',  wort: 'empfohlen' },
   '-':  { text: 'Nicht empfohlen', zeichen: '–', wort: 'nicht empfohlen' },
   '':   { text: 'Keine Angabe',   zeichen: '',   wort: '' },
 };
@@ -264,9 +264,12 @@ function legendeHtml() {
     <h3 id="legende-titel" class="legende-titel">Legende</h3>
     <ul>${REIHENFOLGE.map(k => `<li><span class="marke"><span class="segmente"><span class="haupt seg-${k}" style="--hell:${STUFEN[k].hell}">${STUFEN[k].text}</span></span></span></li>`).join('')}</ul>
     <p>Jedes Feld nennt die beste Bewertung. „teils bedingt“ und ein Farbverlauf heißen: Innerhalb der Spalte
-      ändert sich die Bewertung, links für Häuser mit geringerem, rechts für Häuser mit höherem
-      Heizwärmebedarf.
-      Die Spalten rechts sagen, welche Ergänzung empfohlen wird.</p>
+      ändert sich die Bewertung, links für Häuser mit geringerem, rechts für Häuser mit höherem Heizwärmebedarf.</p>
+    <ul class="legende-ergaenzung">
+      <li><span class="haken-marke" aria-hidden="true">✓✓</span> sehr empfohlen</li>
+      <li><span class="haken-marke" aria-hidden="true">✓</span> empfohlen</li>
+      <li><span class="haken-marke" aria-hidden="true">–</span> nicht empfohlen</li>
+    </ul>
   </div>`;
 }
 
@@ -308,9 +311,9 @@ function matrixBauen() {
       </button></td>`).join('')}
     ${s.zusatz.map((z, zi) => `<td data-spalte="${haustypen.length + zi}" class="zusatz">${zusatzErklaerung(s, zi)
       ? `<button type="button" class="zusatz-knopf" data-system="${si}" data-zusatz="${zi}">
-        <span class="zusatz-wort" aria-hidden="true">${esc(ZUSATZ[z].wort)}</span><span class="zusatz-i" aria-hidden="true">i</span>
+        <span class="zusatz-wort" aria-hidden="true">${esc(ZUSATZ[z].zeichen)}</span><span class="zusatz-i" aria-hidden="true">i</span>
         <span class="unsichtbar">${esc(ZUSATZ[z].text)}. Erklärung anzeigen</span></button>`
-      : `<span class="zusatz-wort" aria-hidden="true">${esc(ZUSATZ[z].wort)}</span><span class="unsichtbar">${esc(ZUSATZ[z].text)}</span>`}</td>`).join('')}
+      : `<span class="zusatz-wort" aria-hidden="true">${esc(ZUSATZ[z].zeichen)}</span><span class="unsichtbar">${esc(ZUSATZ[z].text)}</span>`}</td>`).join('')}
   </tr>`).join('');
 
   // Feste Spaltenbreiten: sonst machen lange Verlaeufe einzelne Spalten breit.
