@@ -16,9 +16,9 @@ const REIHENFOLGE = ['sehr', 'gut', 'weniger', 'nicht', 'sinnlos'];
 
 // Zusatzspalten (Warmwasser, Smart Grid) verwenden + / ++ / -.
 const ZUSATZ = {
-  '++': { text: 'Sehr empfohlen', zeichen: '✓✓', wort: 'sehr empfohlen' },
-  '+':  { text: 'Empfohlen',      zeichen: '✓',  wort: 'empfohlen' },
-  '-':  { text: 'Nicht empfohlen', zeichen: '–', wort: 'nicht empfohlen' },
+  '++': { text: 'Sehr empfehlenswert', zeichen: '✓✓', wort: 'sehr empfehlenswert' },
+  '+':  { text: 'Empfehlenswert', zeichen: '✓',  wort: 'empfehlenswert' },
+  '-':  { text: 'Nicht empfehlenswert', zeichen: '–', wort: 'nicht empfehlenswert' },
   '':   { text: 'Keine Angabe',   zeichen: '',   wort: '' },
 };
 
@@ -266,9 +266,9 @@ function legendeHtml() {
     <p>Jedes Feld nennt die beste Bewertung. „teils bedingt“ und ein Farbverlauf heißen: Innerhalb der Spalte
       ändert sich die Bewertung, links für Häuser mit geringerem, rechts für Häuser mit höherem Heizwärmebedarf.</p>
     <ul class="legende-ergaenzung">
-      <li><span class="haken-marke" aria-hidden="true">✓✓</span> sehr empfohlen</li>
-      <li><span class="haken-marke" aria-hidden="true">✓</span> empfohlen</li>
-      <li><span class="haken-marke" aria-hidden="true">–</span> nicht empfohlen</li>
+      <li><span class="haken-marke" aria-hidden="true">✓✓</span> sehr empfehlenswert</li>
+      <li><span class="haken-marke" aria-hidden="true">✓</span> empfehlenswert</li>
+      <li><span class="haken-marke" aria-hidden="true">–</span> nicht empfehlenswert</li>
     </ul>
   </div>`;
 }
