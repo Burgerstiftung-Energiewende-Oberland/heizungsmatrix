@@ -16,10 +16,10 @@ const REIHENFOLGE = ['sehr', 'gut', 'weniger', 'nicht', 'sinnlos'];
 
 // Zusatzspalten (Warmwasser, Smart Grid) verwenden + / ++ / -.
 const ZUSATZ = {
-  '++': { text: 'Sehr empfohlen', zeichen: '++' },
-  '+':  { text: 'Empfohlen',      zeichen: '+' },
-  '-':  { text: 'Nicht empfohlen', zeichen: '–' },
-  '':   { text: 'Keine Angabe',   zeichen: '' },
+  '++': { text: 'Sehr empfohlen', zeichen: '++', wort: 'sehr empfohlen' },
+  '+':  { text: 'Empfohlen',      zeichen: '+',  wort: 'empfohlen' },
+  '-':  { text: 'Nicht empfohlen', zeichen: '–', wort: 'nicht empfohlen' },
+  '':   { text: 'Keine Angabe',   zeichen: '',   wort: '' },
 };
 
 // Symbole fuer die Zusatzspalten, eigene Entwuerfe in der EWO-Palette.
@@ -266,7 +266,7 @@ function legendeHtml() {
     <p>Jedes Feld nennt die beste Bewertung. „teils bedingt“ und ein Farbverlauf heißen: Innerhalb der Spalte
       ändert sich die Bewertung, links für Häuser mit geringerem, rechts für Häuser mit höherem
       Heizwärmebedarf.
-      Warmwasser und Stromkopplung: ++ sehr empfohlen, + empfohlen, – nicht empfohlen.</p>
+      Die Spalten rechts sagen, welche Ergänzung empfohlen wird.</p>
   </div>`;
 }
 
@@ -284,8 +284,7 @@ function matrixBauen() {
   const kopf1 = `<tr>
     <td class="ecke" rowspan="2"></td>
     <th scope="colgroup" colspan="${haustypen.length}" class="gruppe">${esc(gruppen.haustypen.titel)}<sup><a href="#fn-2" aria-label="Anmerkung 2: Heizwärmebedarf">2</a></sup> ${info('haustypen', gruppen.haustypen.titel)}</th>
-    <th scope="colgroup" colspan="${ww}" class="gruppe gruppe-zusatz">${trennbar(gruppen.warmwasser.titel)} ${info('warmwasser', gruppen.warmwasser.titel)}</th>
-    <th scope="colgroup" colspan="${strom}" class="gruppe gruppe-zusatz">${trennbar(gruppen.strom.titel)}${gruppen.strom.erklaerung ? ` ${info('strom', gruppen.strom.titel)}` : ''}</th>
+    <th scope="colgroup" colspan="${ww + strom}" class="gruppe gruppe-zusatz">${esc(gruppen.ergaenzung.titel)} ${info('ergaenzung', gruppen.ergaenzung.titel)}</th>
   </tr>`;
   const kopf2 = `<tr>${haustypen.map((h, i) => `<th scope="col" data-spalte="${i}" class="haustyp-kopf">
       <span class="kopf-name">${trennbar(h.name)}${h.fussnote ? `<sup><a href="#fn-${h.fussnote}" aria-label="Anmerkung ${h.fussnote}">${h.fussnote}</a></sup>` : ''}</span>
@@ -309,9 +308,9 @@ function matrixBauen() {
       </button></td>`).join('')}
     ${s.zusatz.map((z, zi) => `<td data-spalte="${haustypen.length + zi}" class="zusatz">${zusatzErklaerung(s, zi)
       ? `<button type="button" class="zusatz-knopf" data-system="${si}" data-zusatz="${zi}">
-        <span aria-hidden="true">${esc(ZUSATZ[z].zeichen)}</span><span class="zusatz-i" aria-hidden="true">i</span>
+        <span class="zusatz-wort" aria-hidden="true">${esc(ZUSATZ[z].wort)}</span><span class="zusatz-i" aria-hidden="true">i</span>
         <span class="unsichtbar">${esc(ZUSATZ[z].text)}. Erklärung anzeigen</span></button>`
-      : `<span aria-hidden="true">${esc(ZUSATZ[z].zeichen)}</span><span class="unsichtbar">${esc(ZUSATZ[z].text)}</span>`}</td>`).join('')}
+      : `<span class="zusatz-wort" aria-hidden="true">${esc(ZUSATZ[z].wort)}</span><span class="unsichtbar">${esc(ZUSATZ[z].text)}</span>`}</td>`).join('')}
   </tr>`).join('');
 
   // Feste Spaltenbreiten: sonst machen lange Verlaeufe einzelne Spalten breit.
