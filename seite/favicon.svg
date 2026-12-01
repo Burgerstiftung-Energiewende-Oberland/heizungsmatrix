@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="32" height="32" rx="7" fill="#2E62A6"/>
+  <path d="M4.5 15.5 16 5.5l11.5 10M8 13.2V26.5h16V13.2" stroke="#fff" stroke-width="2.6"/>
+  <!-- Wende-Pfeil aus dem EWO-Logo -->
+  <path d="M19.5 15.2c-4.4-.3-7.4 1.8-7.4 4.6 0 2 1.7 3.4 4.3 3.4" stroke="#F28705" stroke-width="2.4"/>
+  <path d="M15.6 20.7 19.7 23.2 15.6 25.7Z" fill="#F28705"/>
+</svg>
