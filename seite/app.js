@@ -33,7 +33,7 @@ const SYMBOLE = {
     <rect x="2" y="13" width="19" height="16" rx="1.5" stroke="#2E62A6"/>
     <path stroke="#2E62A6" d="M2 17.5h19M6.75 17.5V29M11.5 17.5V29M16.25 17.5V29"/></svg>`,
   // Photovoltaik-Modul speist das Aussengeraet einer Waermepumpe
-  'Wärmepumpe + Photovoltaik': `${SVG_KOPF}
+  'Wärmepumpe + PV': `${SVG_KOPF}
     <rect x="2" y="3" width="14" height="10" rx="1" fill="#e7eef7" stroke="#2E62A6"/>
     <path stroke="#2E62A6" stroke-width="1.5" d="M2 8h14M6.7 3v10M11.3 3v10"/>
     <path stroke="#F28705" d="M9 13v5.5h3"/>
@@ -41,7 +41,7 @@ const SYMBOLE = {
     <circle cx="19" cy="22.5" r="4" stroke="#2E62A6"/>
     <path stroke="#2E62A6" stroke-width="1.5" d="M19 18.5v8M15 22.5h8M26.5 19.5v6"/></svg>`,
   // Strom und Waerme im Kreislauf
-  'Verknüpfung von Wärme- und Stromerzeugung über Smart Grid Ready': `${SVG_KOPF}
+  'Smart Grid Ready': `${SVG_KOPF}
     <path stroke="#F28705" d="M5.4 13A11 11 0 0 1 26.6 13"/>
     <polyline stroke="#F28705" points="23.7,10.7 26.6,13 27.9,9.5"/>
     <path stroke="#2E62A6" d="M26.6 19A11 11 0 0 1 5.4 19"/>
@@ -290,8 +290,8 @@ function matrixBauen() {
   const kopf2 = `<tr>${haustypen.map((h, i) => `<th scope="col" data-spalte="${i}" class="haustyp-kopf">
       <span class="kopf-name">${trennbar(h.name)}${h.fussnote ? `<sup><a href="#fn-${h.fussnote}" aria-label="Anmerkung ${h.fussnote}">${h.fussnote}</a></sup>` : ''}</span>
       <span class="kopf-klasse">${plakette(h, i)}</span>
-      <span class="kopf-hwb"><span class="ohne-umbruch">${esc(h.hwb)}</span> <span class="ohne-umbruch">kWh/(m²·a)</span></span>
-      <span class="kopf-info">${haustypInfo(i)}</span>
+      <span class="kopf-werte"><span class="kopf-hwb"><span class="ohne-umbruch">${esc(h.hwb)}</span> <span class="ohne-umbruch">kWh/(m²·a)</span></span>
+      ${haustypInfo(i)}</span>
     </th>`).join('')}
     ${zusatzspalten.map((z, i) => `<th scope="col" data-spalte="${haustypen.length + i}" class="zusatz-kopf"><span class="kopf-name">${trennbar(z.name)}</span>${SYMBOLE[z.name] || ''}</th>`).join('')}
   </tr>`;
@@ -319,6 +319,18 @@ function matrixBauen() {
     `${zusatzspalten.map(() => '<col class="sp-zusatz">').join('')}</colgroup>`;
   tabelle.insertAdjacentHTML('beforeend', `${spalten}<thead>${kopf1}${kopf2}</thead><tbody>${zeilen}</tbody>`);
   $('legende-matrix').innerHTML = legendeHtml();
+  // Ueberschriften im Tabellenkopf gleich hoch machen, damit Symbole, kWh-Werte
+  // und i-Knoepfe auf einer Linie stehen, egal wie viele Zeilen ein Titel braucht.
+  const kopfAngleichen = () => {
+    const namen = [...tabelle.querySelectorAll('thead .kopf-name')];
+    namen.forEach(n => { n.style.minHeight = '0'; });
+    const hoehe = Math.max(...namen.map(n => n.offsetHeight));
+    namen.forEach(n => { n.style.minHeight = `${hoehe}px`; });
+  };
+  kopfAngleichen();
+  if (document.fonts) document.fonts.ready.then(kopfAngleichen);
+  let kopfWarten;
+  addEventListener('resize', () => { clearTimeout(kopfWarten); kopfWarten = setTimeout(kopfAngleichen, 100); });
   kartenBauen();
 
   // Spalte hervorheben, solange Maus oder Fokus darin ist (Zeile macht CSS).
@@ -713,6 +725,8 @@ function ansichtSetzen(ansicht) {
   }
   $('ansicht-haustyp').hidden = ansicht !== 'haustyp';
   $('ansicht-matrix').hidden = ansicht !== 'matrix';
+  // Tabellenkopf erst messbar, wenn die Matrix sichtbar ist
+  if (ansicht === 'matrix') dispatchEvent(new Event('resize'));
 }
 
 function adresseLesen() {

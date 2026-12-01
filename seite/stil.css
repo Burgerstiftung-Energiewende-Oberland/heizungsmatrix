@@ -125,19 +125,21 @@ main { padding-top: 20px; padding-bottom: 32px; }
 #matrix thead tr:last-child th { border-bottom: 2px solid var(--blau); }
 
 .haustyp-kopf span { display: block; }
-.kopf-name { font-size: .8rem; line-height: 1.25; min-height: 6.25rem; hyphens: auto; overflow-wrap: break-word; } /* bis fuenf Zeilen samt Fussnotenlink */
+.kopf-name { font-size: .8rem; line-height: 1.25; min-height: 4.6rem; hyphens: auto; overflow-wrap: break-word; } /* bis fuenf Zeilen samt Fussnotenlink */
 .kopf-klasse { font-size: 1.1rem; line-height: 1; margin: 4px 0 3px; }
-@media screen and (max-width: 1050px) { .kopf-name { min-height: 7.5rem; } } /* schmale Spalten: bis sechs Zeilen */
-.kopf-info { margin-top: 4px; }
-.kopf-info .info-knopf { margin-left: 0; }
+@media screen and (max-width: 1050px) { .kopf-name { min-height: 5.2rem; } } /* schmale Spalten: bis vier Zeilen samt Fussnote */
+/* kWh-Wert und i-Knopf nebeneinander, spart eine Zeile */
+.haustyp-kopf .kopf-werte { display: flex; align-items: center; justify-content: center; gap: 4px; margin-top: 2px; }
+.haustyp-kopf .kopf-werte .info-knopf { margin-left: 0; flex: none; }
+.haustyp-kopf .kopf-werte .kopf-hwb { display: block; }
 .ohne-umbruch { white-space: nowrap; }
 /* Wie bei den Haustypen: Ueberschrift oben, Symbol darunter auf einer Linie */
 .zusatz-kopf .kopf-name { display: block; }
-.zusatz-kopf .symbol { display: block; width: 32px; height: 32px; margin: 10px auto 0; }
+.zusatz-kopf .symbol { display: block; width: 32px; height: 32px; margin: 5px auto 0; }
 
 /* Daemm-Symbol je Haustyp (Zeichnung in app.js) */
 .haus-symbol { display: block; width: 44px; height: 44px; flex: none; }
-.haustyp-kopf .haus-symbol { margin: 0 auto; }
+.haustyp-kopf .haus-symbol { margin: 0 auto; width: 34px; height: 34px; }
 .kopf-hwb { font-weight: 400; font-size: .8rem; line-height: 1.25; color: var(--text-leise); }
 .haustyp-kopf .kopf-hwb .ohne-umbruch { display: inline; } /* Wert und Einheit umbrechen nur dazwischen */
 .kopf-zusatz { font-weight: 400; font-size: .75rem; color: var(--text-leise); margin-top: 2px; }
