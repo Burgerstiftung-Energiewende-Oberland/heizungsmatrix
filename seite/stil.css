@@ -313,7 +313,9 @@ main { padding-top: 20px; padding-bottom: 32px; }
 .eingebettet .seitenkopf { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; padding: 0; border: 0; }
 .eingebettet .herausgeber { display: none; }
 .eingebettet main { padding-top: 4px; }
-.eingebettet body { background: transparent; }
+/* Weiss und ohne Seitenrand, damit die Matrix buendig in der Spalte der EWO-Seite steht */
+.eingebettet body, .eingebettet .seitenfuss { background: #fff; }
+.eingebettet .breite { padding-left: 0; padding-right: 0; }
 
 /* ---------------------------------------------------------- Dialog */
 dialog {
