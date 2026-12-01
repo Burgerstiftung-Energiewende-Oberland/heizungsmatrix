@@ -574,10 +574,13 @@ function systemHinweisHtml(s) {
   if (!s.hinweis) return null;
   const div = document.createElement('div');
   div.className = 'system-hinweis';
-  const h = document.createElement('h3');
-  h.className = 'detail-zwischen';
-  h.textContent = s.hinweis.titel;
-  div.append(h, erklaerungHtml(s.hinweis.text));
+  if (s.hinweis.titel) {
+    const h = document.createElement('h3');
+    h.className = 'detail-zwischen';
+    h.textContent = s.hinweis.titel;
+    div.append(h);
+  }
+  div.append(erklaerungHtml(s.hinweis.text));
   return div;
 }
 

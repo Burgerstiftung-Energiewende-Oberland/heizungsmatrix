@@ -131,8 +131,7 @@
  ],
  "fussnoten": {
   "1": "Nur mit Komfort- oder Einzelraumlüftung mit Wärmerückgewinnung erreichbar.",
-  "2": "Heizwärmebedarf: Wärme in kWh pro m² und Jahr allein für die Raumheizung, unabhängig von der Heizung. Nicht zu verwechseln mit der Effizienzklasse (A+ bis H) im Energieausweis.",
-  "3": "Auch passive Kühlung im Sommer möglich."
+  "2": "Heizwärmebedarf: Wärme in kWh pro m² und Jahr allein für die Raumheizung, unabhängig von der Heizung. Nicht zu verwechseln mit der Effizienzklasse (A+ bis H) im Energieausweis."
  },
  "systeme": [
   {
@@ -267,7 +266,7 @@
   {
    "name": "Erdreich-Wärmepumpe",
    "beschreibung": "Wasser-Wärmeverteilung mit Vorlauf bis ca. 55 °C",
-   "fussnote": "3",
+   "fussnote": "",
    "erklaerung": "Bei Erdwärmepumpen kann die Wärmeentnahme entweder horizontal über Flächenkollektoren, in etwa 1,2 bis 2 m Tiefe, oder senkrecht über Erdwärmesonden, bis zu einer Tiefe von 200 m, erfolgen. Die Temperatur des Erdbodens ist über das Jahr mit etwa 7-12° C relativ konstant und liegt somit während der Heizperiode deutlich über der Außenlufttemperatur. Das bringt Vorteile hinsichtlich der Heizungseffizienz gegenüber einer Außenluftwärmepumpe. Erdwärmepumpen können Vorlauftemperaturen bis etwa 55 °C mit guter Effizienz bereitstellen (Jahresarbeitszahl über 3); je niedriger die Vorlauftemperatur, desto sparsamer arbeiten sie. Ideal sind große Wärmeabgabeflächen wie Fußboden- oder Wandheizungen, oft reichen aber auch größere Heizkörper. Flächenkollektoren eignen sich vor allem für Neubauten; im Bestand ist der Tiefbau dafür meist zu aufwendig, hier kommen eher Erdsonden in Frage.",
    "bewertungen": [
     {
@@ -334,12 +333,16 @@
      "text": "Standortcheck Wärmepumpe im Energie-Atlas Bayern (externe Seite)",
      "url": "https://www.karten.energieatlas.bayern.de/start/?c=677751,5422939&z=7&r=0&l=atkis&comp=standort&mid=0"
     }
-   ]
+   ],
+   "hinweis": {
+    "titel": "",
+    "text": "Im Sommer auch passive Kühlung möglich."
+   }
   },
   {
    "name": "Grundwasser-Wärmepumpe",
    "beschreibung": "Wasser-Wärmeverteilung mit Vorlauf bis ca. 55 °C",
-   "fussnote": "3",
+   "fussnote": "",
    "erklaerung": "Grundwasser-Wärmepumpen entziehen dem Wasser aus mehreren Metern Tiefe die Wärme. Sie arbeiten aufgrund der relativ hohen und über die gesamte Heizsaison konstanten Temperatur des Grundwassers (entsprechend den regionalen Gegebenheiten um ca. 10 °C) sehr effizient. Benötigt werden zwei Brunnen: ein Förderbrunnen (auch Saugbrunnen), der das Grundwasser entnimmt, und ein Schluckbrunnen, der es abgekühlt in den Untergrund zurückgibt. Grundwasser-Wärmepumpen können Vorlauftemperaturen bis etwa 55 °C mit guter Effizienz bereitstellen; am sparsamsten arbeiten sie mit Fußboden-, Wand- oder Deckenheizungen bzw. groß ausgelegten Heizkörpern. Im Sommer kann die Wärmepumpe auch zur passiven Kühlung, also ohne dass der Kompressor in Betrieb ist, genutzt werden. Die (Winter-)Heizflächen im Gebäude werden dabei als Kühlflächen genutzt.",
    "bewertungen": [
     {
@@ -406,7 +409,11 @@
      "text": "Standortcheck Wärmepumpe im Energie-Atlas Bayern (externe Seite)",
      "url": "https://www.karten.energieatlas.bayern.de/start/?c=677751,5422939&z=7&r=0&l=atkis&comp=standort&mid=0"
     }
-   ]
+   ],
+   "hinweis": {
+    "titel": "",
+    "text": "Im Sommer auch passive Kühlung möglich."
+   }
   },
   {
    "name": "Außenluft-Wärmepumpe",
