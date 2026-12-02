@@ -426,14 +426,22 @@ function ergebnisZeichnen() {
   if (h.hinweis) teile.push(hinweisHtml(h.hinweis).outerHTML);
   for (const [k, liste] of gruppen) {
     if (!liste.length) continue;
-    const eintraege = liste.map(({ s, si, b }) => `<li>
-      <details class="system-eintrag">
-        <summary>
-          ${bewertungMarke(b.stufen)}
+    const kopf = (s, b) => `${bewertungMarke(b.stufen)}
           <span class="eintrag-symbol">${SYSTEM_SYMBOLE[s.name] || ''}</span>
           <span class="eintrag-name"><span>${esc(s.name)}</span></span>
           ${s.beschreibung ? `<span class="eintrag-beschreibung">${esc(s.beschreibung)}</span>` : ''}
-          ${b.stufen.length > 1 ? `<span class="eintrag-verlauf">${esc(bewertungText(b.stufen))}</span>` : ''}
+          ${b.stufen.length > 1 ? `<span class="eintrag-verlauf">${esc(bewertungText(b.stufen))}</span>` : ''}`;
+    // Eingebettet (feste Rahmenhoehe, kein Hilfsskript): Begruendung im Dialog
+    // statt Aufklappen, damit die Seite nicht laenger wird als der Rahmen.
+    const eintraege = liste.map(({ s, si, b }) => EINGEBETTET
+      ? `<li><div class="system-eintrag">
+        <button type="button" class="eintrag-knopf" data-system="${si}" data-haustyp="${hi}">
+          ${kopf(s, b)}<span class="unsichtbar">. Begründung anzeigen</span>
+        </button></div></li>`
+      : `<li>
+      <details class="system-eintrag">
+        <summary>
+          ${kopf(s, b)}
         </summary>
         <div class="eintrag-inhalt" data-system="${si}" data-haustyp="${hi}"></div>
       </details></li>`).join('');
@@ -442,7 +450,7 @@ function ergebnisZeichnen() {
     // Ueberschrift steht ausserhalb von summary, sonst verliert sie ihre Rolle.
     const liste_html = `<ul class="systemliste">${eintraege}</ul>`;
     teile.push(`<section class="stufe stufe-${k}"><h4 class="stufe-titel">${titel}</h4>${k === 'sinnlos'
-      ? `<details class="gruppe-sinnlos"><summary>Anzeigen</summary>${liste_html}</details>`
+      ? `<details class="gruppe-sinnlos"${EINGEBETTET ? ' open' : ''}><summary>Anzeigen</summary>${liste_html}</details>`
       : liste_html}</section>`);
   }
   ziel.innerHTML = teile.join('');
@@ -663,6 +671,12 @@ function dialogEinrichten() {
   d.addEventListener('close', () => { if (dialogAusloeser) dialogAusloeser.focus(); });
 
   document.addEventListener('click', e => {
+    const ek = e.target.closest('.eintrag-knopf');
+    if (ek) {
+      const si = Number(ek.dataset.system), hi = Number(ek.dataset.haustyp);
+      dialogOeffnen(`${daten.systeme[si].name}: ${haustypName(daten.haustypen[hi])}`, detailInhalt(si, hi), ek);
+      return;
+    }
     const feld = e.target.closest('.feld');
     if (feld) {
       const si = Number(feld.dataset.system), hi = Number(feld.dataset.haustyp);

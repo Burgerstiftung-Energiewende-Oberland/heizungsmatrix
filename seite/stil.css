@@ -285,15 +285,21 @@ main { padding-top: 20px; padding-bottom: 32px; }
 .stufe-titel .anzahl { font-weight: 400; color: var(--text-leise); }
 .systemliste { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .system-eintrag { background: var(--flaeche); border: 1px solid var(--linie); border-radius: var(--rund); }
-.system-eintrag > summary {
+.system-eintrag > summary, .system-eintrag > .eintrag-knopf {
   /* feste erste Spalte, damit Namen und Beschreibungen buendig beginnen */
   display: grid; grid-template-columns: 7.5rem 36px 1fr auto; column-gap: 20px; align-items: center;
   padding: 10px 12px; cursor: pointer; list-style: none;
 }
 .system-eintrag > summary::-webkit-details-marker { display: none; }
 .system-eintrag > summary::after { content: "▾"; color: var(--blau); grid-column: 4; grid-row: 1; }
+/* Eingebettet: Eintrag als Knopf, der den Dialog oeffnet */
+.system-eintrag > .eintrag-knopf { width: 100%; background: none; border: 0; font: inherit; color: inherit; text-align: left; }
+.system-eintrag > .eintrag-knopf::after { content: "i"; grid-column: 4; grid-row: 1; width: 22px; height: 22px; display: grid; place-items: center;
+  border: 1.5px solid var(--blau); border-radius: 50%; color: var(--blau); font: italic 700 .8rem/1 Georgia, serif; }
+.system-eintrag:has(> .eintrag-knopf:hover) { border-color: var(--blau); }
+.system-eintrag > .eintrag-knopf:focus-visible { outline: 3px solid var(--fokus); outline-offset: 2px; border-radius: var(--rund); }
 .system-eintrag[open] > summary::after { content: "▴"; }
-.system-eintrag > summary .marke { grid-column: 1; grid-row: 1 / span 3; width: 100%; }
+.system-eintrag > summary .marke, .system-eintrag > .eintrag-knopf .marke { grid-column: 1; grid-row: 1 / span 3; width: 100%; }
 /* Symbol als eigene Spalte, groesser und mittig zur Hoehe von Name und Beschreibung */
 .eintrag-symbol { grid-column: 2; grid-row: 1 / span 3; display: flex; align-items: center; justify-content: center; }
 .eintrag-symbol .symbol { width: 36px; height: 36px; }
@@ -398,10 +404,10 @@ dialog::backdrop { background: rgba(20, 30, 50, .55); }
 @media (max-width: 599px) {
   .ansichten { display: flex; }
   .ansicht-knopf { flex: 1; padding: 8px 10px; }
-  .system-eintrag > summary { grid-template-columns: 6.6rem 30px 1fr; column-gap: 10px; }
+  .system-eintrag > summary, .system-eintrag > .eintrag-knopf { grid-template-columns: 6.6rem 30px 1fr; column-gap: 10px; }
   .eintrag-symbol .symbol { width: 30px; height: 30px; }
   .system-eintrag .marke .haupt { padding: 3px 4px; }
-  .system-eintrag > summary::after { display: none; }
+  .system-eintrag > summary::after, .system-eintrag > .eintrag-knopf::after { display: none; }
   .foerderung { align-items: flex-start; flex-wrap: wrap; }
   .foerderung p { flex-basis: 100%; }
   .kopf-raster { flex-direction: column; align-items: flex-start; gap: 12px; }
