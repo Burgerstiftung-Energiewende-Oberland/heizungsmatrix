@@ -78,7 +78,13 @@
   },
   "strom": {
    "titel": "Solarstrom",
-   "erklaerung": "Wärmepumpen und Kombigeräte lassen sich zusammen mit Strom- oder Wärmespeichern so steuern, dass sie selbst erzeugten Solarstrom oder erneuerbaren Strom aus dem Netz optimal nutzen, also vor allem dann laufen, wenn viel Wind- und Sonnenstrom vorhanden ist. Wer die Wärmepumpe beim Netzbetreiber als steuerbare Verbrauchseinrichtung anmeldet, zahlt nach § 14a Energiewirtschaftsgesetz ein reduziertes Netzentgelt; mit einem intelligenten Stromzähler sind zudem dynamische Stromtarife möglich. Wärmepumpen mit dem Zeichen „Smart Grid Ready“ (SG Ready) sind auf diese Anforderungen vorbereitet. Informationen dazu: <a href=\"https://www.waermepumpe.de/normen-technik/sg-ready/\">SG Ready beim Bundesverband Wärmepumpe</a>.<br><br>Nach dem Entwurf des EEG 2027 (Stand 12/2026) soll die Einspeisevergütung für neue kleine Solaranlagen unter 25 kW weitgehend entfallen. Umso wichtiger wird es, den Solarstrom selbst zu nutzen, etwa mit einer Wärmepumpe und einem Speicher."
+   "erklaerung": "Wärmepumpen und Kombigeräte lassen sich zusammen mit Strom- oder Wärmespeichern so steuern, dass sie selbst erzeugten Solarstrom oder erneuerbaren Strom aus dem Netz optimal nutzen, also vor allem dann laufen, wenn viel Wind- und Sonnenstrom vorhanden ist. Wer die Wärmepumpe beim Netzbetreiber als steuerbare Verbrauchseinrichtung anmeldet, zahlt nach § 14a Energiewirtschaftsgesetz ein reduziertes Netzentgelt; mit einem intelligenten Stromzähler sind zudem dynamische Stromtarife möglich. Wärmepumpen mit dem Zeichen „Smart Grid Ready“ (SG Ready) sind auf diese Anforderungen vorbereitet. Informationen dazu: <a href=\"https://www.waermepumpe.de/normen-technik/sg-ready/\">SG Ready beim Bundesverband Wärmepumpe</a>.<br><br>Nach dem Entwurf des EEG 2027 (Stand 12/2026) soll die Einspeisevergütung für neue kleine Solaranlagen unter 25 kW weitgehend entfallen. Umso wichtiger wird es, den Solarstrom selbst zu nutzen, etwa mit einer Wärmepumpe und einem Speicher.",
+   "links": [
+    {
+     "text": "Mehr zur Photovoltaik",
+     "url": "https://energiewende-oberland.de/hp17684/Photovoltaik.htm"
+    }
+   ]
   },
   "ergaenzung": {
    "titel": "Sinnvoll ergänzen mit …",
@@ -180,8 +186,8 @@
      "url": "https://energiewende-oberland.de/hp16158/Nah-Fernwaerme-auf-Basis-Erneuerbarer-Energien.htm"
     },
     {
-     "text": "Videos zur Wärmewende, auch zu Dorfheizungen",
-     "url": "https://energiewende-oberland.de/hp17208/Videos-zur-Waermewende.htm"
+     "text": "Praxisbeispiele Wärmewende im Oberland",
+     "url": "https://energiewende-oberland.de/hp15526/Praxisbeispiele-Waermewende-im-Oberland.htm"
     }
    ],
    "hinweis": {
@@ -241,7 +247,7 @@
    "links": [
     {
      "text": "So funktionieren Wärmepumpen",
-     "url": "https://energiewende-oberland.de/hp16152/Elektrische-Waermepumpen.htm"
+     "url": "https://energiewende-oberland.de/hp21923/Waermepumpen.htm"
     },
     {
      "text": "Praxisbeispiele Wärmepumpen im Oberland",
@@ -310,7 +316,7 @@
    "links": [
     {
      "text": "So funktionieren Wärmepumpen",
-     "url": "https://energiewende-oberland.de/hp16152/Elektrische-Waermepumpen.htm"
+     "url": "https://energiewende-oberland.de/hp21923/Waermepumpen.htm"
     },
     {
      "text": "Praxisbeispiele Wärmepumpen im Oberland",
@@ -379,7 +385,7 @@
    "links": [
     {
      "text": "So funktionieren Wärmepumpen",
-     "url": "https://energiewende-oberland.de/hp16152/Elektrische-Waermepumpen.htm"
+     "url": "https://energiewende-oberland.de/hp21923/Waermepumpen.htm"
     },
     {
      "text": "Praxisbeispiele Wärmepumpen im Oberland",
@@ -439,7 +445,7 @@
    "links": [
     {
      "text": "So funktionieren Wärmepumpen",
-     "url": "https://energiewende-oberland.de/hp16152/Elektrische-Waermepumpen.htm"
+     "url": "https://energiewende-oberland.de/hp21923/Waermepumpen.htm"
     },
     {
      "text": "Praxisbeispiele Wärmepumpen im Oberland",
@@ -666,7 +672,7 @@
    "links": [
     {
      "text": "So funktionieren Holzheizungen",
-     "url": "https://energiewende-oberland.de/hp16146/Biomasse-Heizsysteme-mit-Holzhackschnitzeln.htm"
+     "url": "https://energiewende-oberland.de/hp16122/Biomasse-Heizkessel-fuer-Scheitholz.htm"
     },
     {
      "text": "So funktionieren Pelletheizungen",
@@ -726,7 +732,7 @@
    "links": [
     {
      "text": "So funktionieren Holzheizungen",
-     "url": "https://energiewende-oberland.de/hp16146/Biomasse-Heizsysteme-mit-Holzhackschnitzeln.htm"
+     "url": "https://energiewende-oberland.de/hp16122/Biomasse-Heizkessel-fuer-Scheitholz.htm"
     },
     {
      "text": "So funktionieren Pelletheizungen",

@@ -166,17 +166,31 @@ function esc(t) {
   return String(t).replace(/[&<>"']/g, z => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[z]);
 }
 
+/** Link-Ziel: Eingebettet steht die Matrix auf energiewende-oberland.de,
+ *  dort oeffnen Links auf die eigene Webseite im selben Fenster (die ganze
+ *  Seite wechselt, nicht nur der Rahmen). Sonst und fuer fremde Seiten:
+ *  neues Fenster mit Hinweis fuer Screenreader. */
+const EWO_SEITE = /^https?:\/\/(www\.)?energiewende-oberland\.de(\/|$)/i;
+function imSelbenFenster(url) {
+  return EINGEBETTET && EWO_SEITE.test(url);
+}
+function linkEinstellen(a) {
+  if (imSelbenFenster(a.href)) {
+    a.target = '_top';
+    a.removeAttribute('rel');
+    return;
+  }
+  a.target = '_blank';
+  a.rel = 'noopener';
+  if (!a.querySelector('.unsichtbar')) a.insertAdjacentHTML('beforeend', NEUES_FENSTER);
+}
+
 /** Erklaertexte stammen aus der eigenen Datendatei und enthalten nur
- *  wenige, beim Erzeugen gesaeuberte Elemente. Links oeffnen in neuem Tab
- *  und sagen das auch. */
+ *  wenige, beim Erzeugen gesaeuberte Elemente. */
 function erklaerungHtml(html) {
   const vorlage = document.createElement('template');
   vorlage.innerHTML = html;
-  for (const a of vorlage.content.querySelectorAll('a')) {
-    a.target = '_blank';
-    a.rel = 'noopener';
-    a.insertAdjacentHTML('beforeend', NEUES_FENSTER);
-  }
+  for (const a of vorlage.content.querySelectorAll('a')) linkEinstellen(a);
   const div = document.createElement('div');
   div.className = 'erklaerung';
   div.append(vorlage.content);
@@ -186,11 +200,12 @@ function erklaerungHtml(html) {
 // Wortlaut wie im Redaktionssystem der EWO-Webseite
 const NEUES_FENSTER = '<span class="unsichtbar"> (öffnet in neuem Fenster)</span>';
 
-/** Linkliste nach den EWO-Linkregeln: fett, neues Fenster, Hinweis fuer
- *  Screenreader. */
+/** Linkliste nach den EWO-Linkregeln: fett, Ziel wie bei linkEinstellen. */
 function linklisteHtml(links) {
-  return `<ul class="linkliste">${links.map(l => `<li><strong><a href="${esc(l.url)}" target="_blank" rel="noopener">` +
-    `${esc(l.text)}${NEUES_FENSTER}</a></strong></li>`).join('')}</ul>`;
+  return `<ul class="linkliste">${links.map(l => imSelbenFenster(l.url)
+    ? `<li><strong><a href="${esc(l.url)}" target="_top">${esc(l.text)}</a></strong></li>`
+    : `<li><strong><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.text)}${NEUES_FENSTER}</a></strong></li>`
+  ).join('')}</ul>`;
 }
 
 /** Abschnitt „Mehr dazu“ fuer Dialoge und die Haustyp-Liste. */
@@ -876,6 +891,8 @@ function euSterne() {
 
 async function starten() {
   euSterne();
+  // Feste Links auf die EWO-Webseite (Logo, Fusszeile)
+  for (const a of document.querySelectorAll('a[href]')) if (EWO_SEITE.test(a.href)) linkEinstellen(a);
   try {
     const antwort = await fetch('daten/matrix.json');
     if (!antwort.ok) throw new Error(antwort.statusText);
