@@ -627,6 +627,9 @@ function detailInhalt(si, hi, { mitBewertung = true } = {}) {
     teile.push(p);
   }
   if (b.erklaerung) teile.push(erklaerungHtml(b.erklaerung));
+  // Prinzipskizze gleich sichtbar, nicht erst unter „Über das System“
+  const sk = skizzeHtml(s.name);
+  if (sk) teile.push(sk);
   // In der Liste „Nach Haustyp“ steht der Hinweis schon einmal oben
   if (mitBewertung && daten.haustypen[hi].hinweis) teile.push(hinweisHtml(daten.haustypen[hi].hinweis));
 
@@ -660,8 +663,6 @@ function detailInhalt(si, hi, { mitBewertung = true } = {}) {
     mehr.className = 'detail-system';
     mehr.innerHTML = `<summary>Über das System: ${esc(s.name)}</summary>`;
     mehr.append(erklaerungHtml(s.erklaerung));
-    const sk = skizzeHtml(s.name);
-    if (sk) mehr.append(sk);
     teile.push(mehr);
   }
   return teile;
