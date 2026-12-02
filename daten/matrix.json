@@ -566,22 +566,21 @@
    "bewertungen": [
     {
      "stufen": [
-      "gut",
-      "sehr"
+      "sinnlos"
      ],
-     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO₂-Emission grundsätzlich zu empfehlen. Für Gebäude mit sehr geringem Energiebedarf sind die am Markt erhältlichen Kessel eher zu groß und daher nur eingeschränkt zu empfehlen. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann viel Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da bei Niedrigstenergiegebäuden selbst im kältesten Winter nur alle zwei bis drei Tage nachgeheizt werden muss."
+     "erklaerung": "Scheitholzvergaser sind in so gut gedämmten Häusern zwar technisch möglich, aber nicht sinnvoll. Die am Markt erhältlichen Kessel sind für den geringen Wärmebedarf zu groß, ein großer Pufferspeicher ist nötig, und Kessel, Speicher, Holzlager und das regelmäßige Nachlegen stehen in keinem Verhältnis zur geringen Heizwärme. Mit deutlich weniger Aufwand lässt sich der Bedarf zum Beispiel mit einer Wärmepumpe decken."
     },
     {
      "stufen": [
-      "sehr"
+      "sinnlos"
      ],
-     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO₂-Emission grundsätzlich zu empfehlen. Für Gebäude mit sehr geringem Energiebedarf sind die am Markt erhältlichen Kessel eher zu groß und daher nur eingeschränkt zu empfehlen. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann die erzeugte Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da bei Niedrigstenergiegebäuden selbst im kältesten Winter nur alle zwei bis drei Tage nachgeheizt werden muss."
+     "erklaerung": "Scheitholzvergaser sind in so gut gedämmten Häusern zwar technisch möglich, aber nicht sinnvoll. Die am Markt erhältlichen Kessel sind für den geringen Wärmebedarf zu groß, ein großer Pufferspeicher ist nötig, und Kessel, Speicher, Holzlager und das regelmäßige Nachlegen stehen in keinem Verhältnis zur geringen Heizwärme. Mit deutlich weniger Aufwand lässt sich der Bedarf zum Beispiel mit einer Wärmepumpe decken."
     },
     {
      "stufen": [
-      "sehr"
+      "sinnlos"
      ],
-     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO₂-Emission grundsätzlich zu empfehlen. Sie können ohne Effizienzverlust auch hohe Vorlauftemperaturen bereitstellen, weshalb man an kein spezielles Wärmeabgabesystem gebunden ist und deshalb nur der Komfort den Einsatzbereich einschränkt. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann die erzeugte Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da der Kessel auch überdimensioniert werden kann und selbst im kältesten Winter nicht jeden Tag nachgeheizt werden muss."
+     "erklaerung": "Scheitholzvergaser sind in so gut gedämmten Häusern zwar technisch möglich, aber nicht sinnvoll. Die am Markt erhältlichen Kessel sind für den geringen Wärmebedarf zu groß, ein großer Pufferspeicher ist nötig, und Kessel, Speicher, Holzlager und das regelmäßige Nachlegen stehen in keinem Verhältnis zur geringen Heizwärme. Mit deutlich weniger Aufwand lässt sich der Bedarf zum Beispiel mit einer Wärmepumpe decken."
     },
     {
      "stufen": [
@@ -732,61 +731,6 @@
     {
      "text": "So funktionieren Pelletheizungen",
      "url": "https://energiewende-oberland.de/hp16144/Biomasse-Heizkessel-fuer-Holzpellets.htm"
-    }
-   ]
-  },
-  {
-   "name": "Brennstoffzelle",
-   "beschreibung": "",
-   "fussnote": "",
-   "erklaerung": "Für die Anwendung in herkömmlichen Heizzentralen gibt es marktfähige Produkte, die ähnlich wie kleine Blockheizkraftwerke Strom und Wärme im Verhältnis 1:2 erzeugen. Als monovalente Anlagen sind sie in der Regel zu klein, sodass die meisten Anbieter sie in einen Spitzenlastkessel integrieren. Vorlauftemperaturen bis 70°C sind möglich.",
-   "bewertungen": [
-    {
-     "stufen": [
-      "weniger"
-     ],
-     "erklaerung": "Brennstoffzellen-Kombigeräte können hier mit relativ kleiner Nennleistung und großem Pufferspeicher eingesetzt werden."
-    },
-    {
-     "stufen": [
-      "weniger"
-     ],
-     "erklaerung": "Brennstoffzellen-Kombigeräte können hier mit relativ kleiner Nennleistung und großem Pufferspeicher eingesetzt werden."
-    },
-    {
-     "stufen": [
-      "weniger",
-      "gut"
-     ],
-     "erklaerung": "Brennstoffzellen-Kombigeräte können mit herkömmlichen Nennleistungen eingesetzt werden."
-    },
-    {
-     "stufen": [
-      "gut"
-     ],
-     "erklaerung": "Brennstoffzellen-Kombigeräte können mit herkömmlichen Nennleistungen eingesetzt werden."
-    },
-    {
-     "stufen": [
-      "gut"
-     ],
-     "erklaerung": "Brennstoffzellen-Kombigeräte können mit herkömmlichen Nennleistungen eingesetzt werden."
-    }
-   ],
-   "zusatz": [
-    "-",
-    "-",
-    ""
-   ],
-   "zusatz_erklaerung": [
-    "",
-    "",
-    ""
-   ],
-   "links": [
-    {
-     "text": "Welche Heizung passt zu mir? Alle Heizsysteme im Überblick",
-     "url": "https://energiewende-oberland.de/hp16119/Was-sind-meine-Ersatzoptionen.htm"
     }
    ]
   },
