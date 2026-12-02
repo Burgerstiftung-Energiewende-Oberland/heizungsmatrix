@@ -796,8 +796,10 @@ function dialogInSicht() {
     // Statische Einbindung ohne einbinden.js: Die Elternseite meldet nicht, was
     // sichtbar ist. Sichtbar ist aber das angeklickte Feld, also dort oeffnen.
     if (!dialogAusloeser) return;
-    // Dialogkopf mit Schliessen-Knopf auf Hoehe des Feldes, damit er sicher im Bild ist
-    const hoehe = 560;
+    // Dialogkopf mit Schliessen-Knopf auf Hoehe des Feldes, damit er sicher im Bild ist.
+    // Der Rahmen ist hoch genug (feste Hoehe ca. 2400 px): Dialog in voller Laenge
+    // zeigen, ohne eigenen Scrollbalken; gelesen wird mit dem Scrollen der Seite.
+    const hoehe = innerHeight - 2 * rand;
     d.style.maxHeight = `${hoehe}px`;
     const feldOben = dialogAusloeser.getBoundingClientRect().top;
     const oben = Math.min(feldOben - 8, innerHeight - Math.min(d.offsetHeight, hoehe) - rand);
