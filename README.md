@@ -1,7 +1,7 @@
 # Heizungs-Matrix für das Ein- und Zweifamilienhaus
 
 Welches Heizsystem passt zu welchem Haus? Die Matrix bewertet 14 Heizsysteme
-für sechs Haustypen, vom Passivhaus bis zum unsanierten Altbau, mit einer
+für fünf Haustypen, vom Passivhaus bis zum unsanierten Altbau, mit einer
 Begründung zu jeder Bewertung.
 
 **Zur Seite:** https://burgerstiftung-energiewende-oberland.github.io/heizungsmatrix/

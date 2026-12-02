@@ -142,7 +142,7 @@ function zusatzErklaerung(s, zi) {
  * Immer nur Schmuck, der Titel steht daneben. */
 const HAUS_UMRISS = 'M4 15.5 16 5l12 10.5M7 13v16h18V13M20.5 8.5V5.5h3v5.6';
 function plakette(h, i) {
-  const n = i;   // 0 bis 5 Wellen, Reihenfolge wie daten.haustypen
+  const n = i;   // 0 bis 4 Wellen, Reihenfolge wie daten.haustypen
   const wellen = Array.from({ length: n }, (_, k) => {
     const x = 16 + (k - (n - 1) / 2) * 3.2;
     return `<path d="M${x.toFixed(1)} 26.5q1.2-1.2 0-2.4q-1.2-1.2 0-2.4q1.2-1.2 0-2.4" stroke="${O}" stroke-width="1.5"/>`;
@@ -351,7 +351,7 @@ function matrixBauen() {
 }
 
 /** Gesamte Matrix fuer schmale Bildschirme: je System eine Karte mit den
- *  sechs Bewertungen. Kein Querscrollen, Lesereihenfolge wie gesprochen.
+ *  fünf Bewertungen. Kein Querscrollen, Lesereihenfolge wie gesprochen.
  *  Per CSS wird je nach Breite nur Tabelle oder Karten gezeigt. */
 function kartenBauen() {
   const { haustypen, zusatzspalten, systeme, gruppen } = daten;

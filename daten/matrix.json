@@ -2,20 +2,12 @@
  "titel": "Heizungs-Matrix für das Ein- und Zweifamilienhaus",
  "haustypen": [
   {
-   "name": "Passivhaus",
-   "klasse": "A++",
-   "hwb": "≤ 10",
-   "fussnote": "1",
-   "zusatz": "zertifiziert oder gleichwertig, mit Lüftungsanlage mit Wärmerückgewinnung",
-   "tooltip": "Extrem gut gedämmte Gebäude, die kaum noch Heizwärme brauchen. Meist mit Dreifachverglasung, luftdichter Hülle und kontrollierter Wohnraumlüftung."
-  },
-  {
-   "name": "Passivhaus-Niveau / KfW-Effizienzhaus 40",
+   "name": "Passivhaus / KfW-Effizienzhaus 40",
    "klasse": "A+",
    "hwb": "≤ 15",
    "fussnote": "1",
-   "zusatz": "sehr effizienter Neubau oder Sanierung auf Spitzenniveau",
-   "tooltip": "Neubauten oder Komplettsanierungen, die als KfW-Effizienzhaus 40 gefördert wurden oder Passivhaus-Standard erreichen."
+   "zusatz": "zertifiziert oder gleichwertig, mit Lüftungsanlage mit Wärmerückgewinnung",
+   "tooltip": "Extrem gut gedämmte Gebäude, die kaum noch Heizwärme brauchen. Meist mit Dreifachverglasung, luftdichter Hülle und kontrollierter Wohnraumlüftung. Dazu zählen auch Neubauten oder Komplettsanierungen, die als KfW-Effizienzhaus 40 gefördert wurden."
   },
   {
    "name": "KfW-Effizienzhaus 55 / sehr guter Neubau",
@@ -144,12 +136,6 @@
      "stufen": [
       "gut"
      ],
-     "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt sehr hohen Komfort, benötigt im Haus sehr wenig Platz und ist praktisch wartungsfrei. Wird die Wärme aus Biomasse erzeugt, ist auch der CO₂-Ausstoß sehr gering. Beim Passivhaus ist die Wärmeabnahmemenge jedoch so gering, dass der Anschluss an ein Nah-/Fernwärmenetz und die Installation eines wassergeführten Wärmeabgabesystems – gegenüber einer Komfortlüftung mit Luftheizung oder einem Kombigerät – zumeist weder für den Hauseigentümer noch für den Wärmelieferanten wirtschaftlich ist."
-    },
-    {
-     "stufen": [
-      "gut"
-     ],
      "erklaerung": "Der Anschluss an ein Nah-/Fernwärme-Netz bringt sehr hohen Komfort, benötigt im Haus sehr wenig Platz und ist praktisch wartungsfrei. Wird die Wärme aus Biomasse erzeugt, ist auch der CO₂-Ausstoß sehr gering. Beim Niedrigstenergiehaus ist die Wärmeabnahmemenge so gering, dass der Anschluss an ein Nah-/Fernwärmenetz zumeist weder für den Wärmebezieher, noch für den Wärmelieferanten wirtschaftlich ist."
     },
     {
@@ -209,14 +195,6 @@
    "fussnote": "",
    "erklaerung": "Bei Erdwärmepumpen kann die Wärmeentnahme entweder horizontal über Flächenkollektoren, in etwa 1,2 bis 2 m Tiefe, oder senkrecht über Erdwärmesonden, bis zu einer Tiefe von 200 m, erfolgen. Die Temperatur des Erdbodens ist über das Jahr mit etwa 7-12° C relativ konstant und liegt somit während der Heizperiode deutlich über der Außenlufttemperatur. Das bringt Vorteile hinsichtlich der Heizungseffizienz gegenüber einer Außenluftwärmepumpe. Erdwärmepumpen können Vorlauftemperaturen bis etwa 55 °C mit guter Effizienz bereitstellen (Jahresarbeitszahl über 3); je niedriger die Vorlauftemperatur, desto sparsamer arbeiten sie. Ideal sind große Wärmeabgabeflächen wie Fußboden- oder Wandheizungen, oft reichen aber auch größere Heizkörper. Flächenkollektoren eignen sich vor allem für Neubauten; im Bestand ist der Tiefbau dafür meist zu aufwendig, hier kommen eher Erdsonden in Frage.",
    "bewertungen": [
-    {
-     "stufen": [
-      "weniger",
-      "gut",
-      "sehr"
-     ],
-     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Beim Passivhaus bedeutet jedoch die Installation eines klassischen Wärmepumpensystems gegenüber einer Komfortlüftung mit Luftheizung oder einem Kombigerät eine unnötige Erhöhung der Investitionskosten. Daher wird im Passivhaus eine Erdreich-Wärmepumpe nur eingeschränkt empfohlen."
-    },
     {
      "stufen": [
       "sehr"
@@ -285,13 +263,6 @@
    "fussnote": "",
    "erklaerung": "Grundwasser-Wärmepumpen entziehen dem Wasser aus mehreren Metern Tiefe die Wärme. Sie arbeiten aufgrund der relativ hohen und über die gesamte Heizsaison konstanten Temperatur des Grundwassers (entsprechend den regionalen Gegebenheiten um ca. 10 °C) sehr effizient. Benötigt werden zwei Brunnen: ein Förderbrunnen (auch Saugbrunnen), der das Grundwasser entnimmt, und ein Schluckbrunnen, der es abgekühlt in den Untergrund zurückgibt. Grundwasser-Wärmepumpen können Vorlauftemperaturen bis etwa 55 °C mit guter Effizienz bereitstellen; am sparsamsten arbeiten sie mit Fußboden-, Wand- oder Deckenheizungen bzw. groß ausgelegten Heizkörpern. Im Sommer kann die Wärmepumpe auch zur passiven Kühlung, also ohne dass der Kompressor in Betrieb ist, genutzt werden. Die (Winter-)Heizflächen im Gebäude werden dabei als Kühlflächen genutzt.",
    "bewertungen": [
-    {
-     "stufen": [
-      "weniger",
-      "gut"
-     ],
-     "erklaerung": "Wärmepumpen arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Beim Passivhaus bedeutet jedoch die Installation eines klassischen Wärmepumpensystems gegenüber einer Komfortlüftung mit Luftheizung oder einem Kombigerät eine unnötige Erhöhung der Investitionskosten. Daher wird für das Passivhaus eine Grundwasser-Wärmepumpe nur eingeschränkt empfohlen."
-    },
     {
      "stufen": [
       "gut"
@@ -365,12 +336,6 @@
      "stufen": [
       "sehr"
      ],
-     "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Ein Passivhaus braucht nur sehr wenig Heizwärme, sodass eine kleine Außenluft-Wärmepumpe genügt und mit niedrigen Vorlauftemperaturen sehr effizient arbeitet. Gegenüber einer Komfortlüftung mit Luftheizung oder einem Kombigerät ist ein wassergeführtes Wärmeabgabesystem zwar teurer, dafür lassen sich Heizung und Warmwasser flexibel und komfortabel versorgen. Durch eine sorgfältige Planung lassen sich störende Geräusche für die Nachbarn vermeiden."
-    },
-    {
-     "stufen": [
-      "sehr"
-     ],
      "erklaerung": "Außenluft-Wärmepumpen sind in der Anschaffung relativ kostengünstig. Sie arbeiten umso effizienter, je niedriger die Vorlauftemperatur in das Wärmeabgabesystem ist. Daher eignen sie sich ideal für gut gedämmte Gebäude. Außenluft-Wärmepumpen passen sehr gut zu Niedrigstenergiehäusern. Optimal und energieeffizient arbeiten sie aber nur in Kombination mit Flächenheizungen wie Fußboden- oder Wandheizungen. Durch eine sehr gute Planung können störende Geräuschentwicklungen während des Betriebs und somit unnötige Diskussionen mit den Nachbarn vermieden werden."
     },
     {
@@ -428,13 +393,6 @@
    "fussnote": "",
    "erklaerung": "Ein Wärmepumpen-Kombigerät vereint in einem abgestimmten System sowohl die Lüftungsfunktion mit Rückgewinnung, als auch die Heizung (Kühlung) und Warmwasserbereitung. Alle wärme- und lüftungstechnischen Funktionen der Haustechnik sind damit in einem Gerät vereint. Es nutzt dabei nicht nur die Abluft als Wärmequelle, sondern zusätzlich auch die Außenluft oder die Erdwärme. An das Gebäude abgegeben wird die Wärme hauptsächlich über ein wassergeführtes Wärmeverteilsystem und nur zu einem geringen Ausmaß über die Zuluft (um diese mit komfortablen Temperaturen in die Räume einzubringen).<br>Weitere Informationen dazu unter:<br><a href=\"https://www.xn--komfortlftung-3ob.at/einfamilienhaus/lueftung-und-heizsystem/\"> www.komfortlüftung.at</a>",
    "bewertungen": [
-    {
-     "stufen": [
-      "gut",
-      "sehr"
-     ],
-     "erklaerung": "In einem Kombigerät sind Komfort-Lüftung, Heizung und Warmwasserbereitung in einem Gerät platzsparend und kostengünstig vereint. In Kombination mit einem wassergeführten Wärmeabgabesystem (auf Niedertemperaturbasis) ist der Einsatz im Passivhaus sehr empfehlenswert."
-    },
     {
      "stufen": [
       "sehr"
@@ -501,13 +459,7 @@
       "gut",
       "weniger"
      ],
-     "erklaerung": "Die geringe Energiemenge, die für die Beheizung eines Passivhauses erforderlich ist, kann durch die Nacherwärmung der Zuluft in einer Komfort-Lüftungsanlage bereitgestellt werden. Allerdings sollte darauf geachtet werden, dass die Passivhauskriterien eingehalten werden. Ansonsten kann es zu Komforteinbußen durch zu hohe Zuluft-Temperaturen (über 52 °C) oder zu hohe Luftmengen (trockene Luft, Zugluft) oder zu niedrigen Raumtemperaturen kommen."
-    },
-    {
-     "stufen": [
-      "sinnlos"
-     ],
-     "erklaerung": "Es ist nicht möglich, ein Gebäude dieser Energieklasse ausschließlich über eine Komfort-Lüftungsanlage zu beheizen."
+     "erklaerung": "Bei einem Passivhaus oder KfW-Effizienzhaus 40 (Jahresheizwärmebedarf bis 15 kWh/(m²a)) ist die nötige Heizwärme so gering, dass sie über die Nacherwärmung der Zuluft in einer Komfort-Lüftungsanlage bereitgestellt werden kann. Allerdings sollte darauf geachtet werden, dass die Passivhauskriterien eingehalten werden. Ansonsten kann es zu Komforteinbußen durch zu hohe Zuluft-Temperaturen (über 52 °C), zu hohe Luftmengen (trockene Luft, Zugluft) oder zu niedrige Raumtemperaturen kommen."
     },
     {
      "stufen": [
@@ -557,13 +509,6 @@
    "fussnote": "",
    "erklaerung": "Holzpellets sind kleine Presslinge aus naturbelassenen Säge- und Hobelspänen. Sie sind ein genormter Brennstoff mit gleichbleibender Qualität, erkennbar zum Beispiel am Zertifikat ENplus A1. Eine Pelletheizung arbeitet vollautomatisch: Eine Förderschnecke oder ein Saugsystem bringt die Pellets aus dem Lagerraum oder einem Gewebetank in den Kessel, Zündung und Leistung regelt die Steuerung. Für den Jahresvorrat braucht es einen trockenen Lagerraum, die Lieferung kommt per Silowagen. Bis auf das Leeren des Aschebehälters wenige Male im Jahr ist kaum Aufwand nötig. Ein Pufferspeicher verlängert die Laufzeiten des Kessels und senkt so die Emissionen. Eine saubere Verbrennung ist gegeben, wenn der Kessel die Grenzwerte der 1. Bundes-Immissionsschutzverordnung (1. BImSchV, Stufe 2) einhält. Stammt das Holz aus nachhaltiger Forstwirtschaft, heizt man mit Pellets deutlich klimafreundlicher als mit Öl oder Gas.",
    "bewertungen": [
-    {
-     "stufen": [
-      "weniger",
-      "gut"
-     ],
-     "erklaerung": "Pelletsheizungen ermöglichen ein komfortables und automatisches Heizen. Lediglich der Aschebehälter ist wenige Male im Jahr zu entleeren. Pellets sind ein normierter Brennstoff. Sie werden im Nahbereich der Heizungsanlage gelagert und über Schnecken oder „Saugfördersysteme“ (bis zu 15 m) in den Kessel gefördert. In Niedrigstenergiehäusern ist zumeist die Installation eines Pufferspeichers erforderlich, um die Ein- und Ausschaltzyklen im sehr niedrigen Leistungsbereich zu minimieren und so eine effiziente und kostengünstige Verbrennung sicherzustellen."
-    },
     {
      "stufen": [
       "gut"
@@ -621,13 +566,6 @@
    "bewertungen": [
     {
      "stufen": [
-      "sinnlos",
-      "gut"
-     ],
-     "erklaerung": "Scheitholzvergaser sind relativ günstig und wegen der geringen CO₂-Emission grundsätzlich zu empfehlen. Für Gebäude mit sehr geringem Energiebedarf sind die am Markt erhältlichen Kessel eher zu groß und daher nur eingeschränkt zu empfehlen. Zu einer Scheitholz-Zentralheizung gehört immer ein Pufferspeicher. So kann viel Wärme zwischengespeichert und bei Bedarf an das Gebäude abgegeben werden. Das erhöht den Komfort, da bei Niedrigstenergiegebäuden selbst im kältesten Winter nur alle zwei bis drei Tage nachgeheizt werden muss."
-    },
-    {
-     "stufen": [
       "gut",
       "sehr"
      ],
@@ -682,12 +620,6 @@
    "fussnote": "",
    "erklaerung": "Ein Kamin- oder Kachelofen kann, wenn er mit einer entsprechenden Wassertasche ausgestattet ist, als Zentralheizung mit einer Radiator- oder Fußbodenheizung betrieben und zur Warmwasserbereitung genutzt werden. Dabei wird ein Teil der Wärme direkt in den Raum und der Rest in einen Pufferspeicher abgegeben. Beide Systeme können als Scheitholz- oder Pelletheizung ausgeführt werden. Wichtig ist, dass der Aufstellungsort und das Verhältnis von Strahlungs- und Heizungsenergie richtig gewählt werden, damit es möglichst zu keiner Überwärmung im Raum kommt. Es ist notwendig, für eine raumluftunabhängige Verbrennung zu sorgen, weil die Gebäude meist so dicht gebaut sind, dass nicht genügend Verbrennungsluft zur Verfügung steht oder ein Lüftungssystem gestört würde. Die Verbrennungsluft kann entweder über einen geeigneten Kamin oder über eine separate Zuleitung zugeführt werden.",
    "bewertungen": [
-    {
-     "stufen": [
-      "gut"
-     ],
-     "erklaerung": "Ein Kamin- oder Kachelofen kann auch als Zentralheizung mit einer Radiator- oder Fußbodenheizung betrieben werden. Dabei wird ein Teil der Wärme direkt in den Raum und der Rest in einen Pufferspeicher abgegeben. Es ist notwendig, für eine raumluftunabhängige Verbrennung zu sorgen. Die Verbrennungsluft kann entweder über einen geeigneten Kamin oder über eine separate Zuleitung zugeführt werden."
-    },
     {
      "stufen": [
       "gut"
@@ -753,12 +685,6 @@
      "stufen": [
       "gut"
      ],
-     "erklaerung": "Im Passivhaus mit offenem Grundriss kann ein klassischer Kamin- oder Kachelofen, ohne wassergeführte Wärmeverteilung, als Ganzhausheizung gut funktionieren. Der erfolgreiche Einsatz dieser Heizsysteme hängt von einer genauen Planung und von sehr viel Erfahrung ab. Die große Herausforderung hierbei liegt in einer gleichmäßigen Wärmeverteilung im gesamten Gebäude. Ideal ist eine Kombination mit einer Komfortlüftung mit Wärmerückgewinnung. Für die Verbrennung ist eine raumluftunabhängige Luftzuführung notwendig."
-    },
-    {
-     "stufen": [
-      "gut"
-     ],
      "erklaerung": "Im Niedrigstenergiehaus mit offenem Grundriss kann ein klassischer Kamin- oder Kachelofen, ohne wassergeführte Wärmeverteilung, als Ganzhausheizung gut funktionieren. Der erfolgreiche Einsatz dieser Heizsysteme hängt von einer genauen Planung und von sehr viel Erfahrung ab. Die große Herausforderung hierbei liegt in einer gleichmäßigen Wärmeverteilung im gesamten Gebäude. Ideal ist eine Kombination mit einer Komfortlüftung mit Wärmerückgewinnung. Für die Verbrennung ist eine raumluftunabhängige Luftzuführung notwendig"
     },
     {
@@ -815,13 +741,6 @@
    "fussnote": "",
    "erklaerung": "Für die Anwendung in herkömmlichen Heizzentralen gibt es marktfähige Produkte, die ähnlich wie kleine Blockheizkraftwerke Strom und Wärme im Verhältnis 1:2 erzeugen. Als monovalente Anlagen sind sie in der Regel zu klein, sodass die meisten Anbieter sie in einen Spitzenlastkessel integrieren. Vorlauftemperaturen bis 70°C sind möglich.",
    "bewertungen": [
-    {
-     "stufen": [
-      "sinnlos",
-      "weniger"
-     ],
-     "erklaerung": "Im Passivhaus ist der Einsatz einer Brennstoffzelle nur sinnvoll, wenn ein wassergeführtes Wärmeverteilsystem besteht. Sofern die Spitzenlast in der Warmwasserbereitung sichergestellt werden kann, ist der monovalente Einsatz möglich."
-    },
     {
      "stufen": [
       "weniger"
@@ -897,12 +816,6 @@
     },
     {
      "stufen": [
-      "sinnlos"
-     ],
-     "erklaerung": "Technisch nicht sinnvoll"
-    },
-    {
-     "stufen": [
       "weniger",
       "gut"
      ],
@@ -938,12 +851,6 @@
    "fussnote": "",
    "erklaerung": "Solarthermische Anlagen ernten pro m² zweimal so viel Energie wie PV-Anlagen. Allerdings steht lediglich Wärme für die Warmwasserbereitung und Heizungsunterstützung zur Verfügung. Sobald hoher Warmwasserbedarf besteht, ist diese Kombination zielführend.",
    "bewertungen": [
-    {
-     "stufen": [
-      "sinnlos"
-     ],
-     "erklaerung": "Technisch nicht sinnvoll"
-    },
     {
      "stufen": [
       "sinnlos"
@@ -1000,13 +907,6 @@
    "fussnote": "",
    "erklaerung": "Eine Elektro-Direktheizung erzeugt aus Strom direkt im Raum Wärme. Die gängigsten Geräte sind Elektro-Konvektoren, Nachspeicherheizungen und Infrarot-Paneele. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten. Strom wird in Deutschland noch zu einem großen Teil in Kohle- und Gaskraftwerken erzeugt. Eine Elektroheizung, die Strom eins zu eins in Wärme umwandelt, verursacht deshalb pro Kilowattstunde Wärme mehr CO₂ als eine Erdgas- oder Ölheizung. Auch die Kombination mit einer Photovoltaikanlage verbessert die Bilanz nur geringfügig, weil diese in den Wintermonaten besonders wenig Strom erzeugen kann. Mit zunehmendem Wärmebedarf der Gebäude steigen die Stromkosten deutlich an und der Vorteil der geringen Investitionskosten wird somit aufgehoben.",
    "bewertungen": [
-    {
-     "stufen": [
-      "gut",
-      "weniger"
-     ],
-     "erklaerung": "In Passivhäusern wird so wenig Wärmeenergie benötigt, dass der Einsatz einer Elektro-Direktheizung in Kombination mit einer thermischen Solaranlage oder Photovoltaikanlage nicht nur von den Betriebskosten, sondern auch von den CO₂-Emissionen her vertretbar ist. Problematisch ist bei allen Elektroheizungen der Stromverbrauch in den Wintermonaten, da in dieser Zeit der Strom derzeit mit hohen CO₂-Emissionen erzeugt wird. Im Falle dieser Option sollte ein zertifizierter Ökostrom bezogen werden."
-    },
     {
      "stufen": [
       "weniger"
